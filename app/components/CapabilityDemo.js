@@ -6,8 +6,8 @@ const tones = ['#376b65', '#955b35', '#4b6586', '#755780'];
 const labels = [
   ['Explore requirements', 'Review the design', 'Preview the website', 'Website published'],
   ['Explore the collection', 'Add to basket', 'Secure checkout', 'Order confirmed'],
-  ['Desktop view', 'Tablet view', 'Mobile view', 'Data synchronised'],
-  ['Describe a task', 'Review source data', 'Inspect summary', 'Workflow complete'],
+  ['Desktop layout', 'Tablet layout', 'Mobile layout', 'Ready on every device'],
+  ['Choose a sales report', 'Check the figures', 'Read the summary', 'Summary ready'],
 ];
 
 function Frame({ children, x = 35, y = 18, w = 250, h = 153 }) {
@@ -146,7 +146,7 @@ function Apps({ s }) {
     <g className="wf-device">
       <rect x={x} y="15" width={width} height="158" rx={s === 2 ? 12 : 7} fill="#fffaf4" stroke="currentColor" strokeWidth="1.5" />
       <rect x={x + 9} y="32" width={width - 18} height="47" rx="4" fill="#b6c9da" />
-      <Text x={160} y={60} size={s === 2 ? 10 : 14}>{labels[2][s]}</Text>
+      <Text x={160} y={60} size={s === 2 ? 10 : 14}>Salaro</Text>
       {[0, 1, 2].map((i) => (
         <g key={i} className="wf-reveal" style={{ animationDelay: `${i * 0.25}s` }}>
           <rect x={x + 9} y={88 + i * 23} width={width - 18} height="17" rx="3" fill="#e2e9ef" />
@@ -170,9 +170,9 @@ function AI({ s }) {
     <Frame>
       {s === 0 ? (
         <g>
-          <Text x={49} y={57} anchor="start">New enquiry</Text>
+          <Text x={49} y={57} anchor="start">Weekly sales report</Text>
           <rect x="70" y="72" width="200" height="34" rx="8" fill="#e5d8e9" />
-          <g className="wf-reveal"><Text x={170} y={93}>Summarise orders</Text></g>
+          <g className="wf-reveal"><Text x={170} y={93}>Summarise this week's sales</Text></g>
           <Cursor x={255} y={105} />
         </g>
       ) : s === 1 ? (

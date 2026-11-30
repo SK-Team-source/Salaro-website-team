@@ -56,10 +56,11 @@ export default function ContactPage() {
     <div className="p-contact contact-editorial">
         <div className="topbar">
           <div className="wrap">
-            <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
+            <a href="/" className="brand">Sala<span>ro</span></a>
             <nav className="nav">
-              <a href="https://salaro.com/practice">Practice</a><a href="https://salaro.com/work">Work</a><a href="https://salaro.com/studio">Studio</a><a href="https://salaro.com/writing">Writing</a><a href="https://salaro.com/contact">Contact</a>
+              <a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact" className="active">Contact</a>
             </nav>
+            <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
             <div className="status"><span className="dot"></span><span className="tag">Replies within one morning</span></div>
           </div>
         </div>
@@ -229,9 +230,10 @@ export default function ContactPage() {
                 <div className="brand">Sala<span style={{color: 'var(--accent)'}}>ro</span></div>
                 <p>A UK-led digital consultancy. Practising since 1995.</p>
               </div>
-              <div className="fcol"><h5>Pages</h5><a href="https://salaro.com/">Home</a><a href="/practice">Practice</a><a href="/work">Work</a><a href="/studio">Studio</a><a href="/writing">Writing</a></div>
-              <div className="fcol"><h5>Recent work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a><a href="/studio">Studio services</a></div>
-              <div className="fcol"><h5>Connect</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a><a href="https://twitter.com/salaro">Twitter / X</a><a href="https://www.instagram.com/salaro">Instagram</a></div>
+              <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
+              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="tel:+447485222490">+44 7485 222490</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
             </div>
             <div className="foot-bot">
               <span className="tag">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>

@@ -57,8 +57,9 @@ export default function ArchivePage() {
     <div className="pg-archive" ref={rootRef}>
       <div className="topbar">
         <div className="wrap">
-          <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="https://salaro.com/practice">Practice</a><a href="https://salaro.com/work" className="active">Work</a><a href="https://salaro.com/migrate">Migrate</a><a href="https://salaro.com/studio">Studio</a><a href="https://salaro.com/contact">Contact</a></nav>
+          <a href="/" className="brand">Sala<span>ro</span></a>
+          <nav className="nav"><a href="/practice">Services</a><a href="/work" className="active">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
       </div>
@@ -136,13 +137,6 @@ export default function ArchivePage() {
             </div>
 
             <div className="yr">
-              <div className="y serif">2024</div>
-              <div className="rows">
-                <a href="https://askdroid.com/" className="row" data-cat="apps"><span className="p-name serif">AskDroid</span><span className="p-d">AI platform</span><span className="p-s">Customer support</span><span className="p-a">Open →</span></a>
-              </div>
-            </div>
-
-            <div className="yr">
               <div className="y serif">2020</div>
               <div className="rows">
                 <a href="https://edenaromata.com" className="row" data-cat="commerce"><span className="p-name serif">Eden Aromate</span><span className="p-d">Brand site</span><span className="p-s">CBD wellness</span><span className="p-a">Open →</span></a>
@@ -197,9 +191,10 @@ export default function ArchivePage() {
               <div className="fbrand">Salaro</div>
               <p>A UK web consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
-            <div className="fcol"><h5>Practice</h5><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/advise">Advise</a></div>
-            <div className="fcol"><h5>Work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><span>Guildford, Surrey</span><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>
           <div className="foot-bot">
             <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>

@@ -11,8 +11,9 @@ export default function PracticePage() {
     <div className="p-practice">
         <div className="topbar">
           <div className="wrap">
-            <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
-            <nav className="nav"><a href="https://salaro.com/practice" className="active">Practice</a><a href="https://salaro.com/work">Work</a><a href="https://salaro.com/studio">Studio</a><a href="https://salaro.com/writing">Writing</a><a href="https://salaro.com/contact">Contact</a></nav>
+            <a href="/" className="brand">Sala<span>ro</span></a>
+            <nav className="nav"><a href="/practice" className="active">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+            <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
             <a href="tel:+447485222490" className="top-cta">Start a project</a>
           </div>
         </div>
@@ -55,7 +56,7 @@ export default function PracticePage() {
                 </div>
                 <div className="practice-proof-grid">
                   <div><b className="serif">1995</b><span>Building for the web since</span></div>
-                  <div><b className="serif">~1,000</b><span>Client sites delivered by our team</span></div>
+                  <div><b className="serif">Nearly 1,000</b><span>Sites built since 1995</span></div>
                   <div><b className="serif">UK + India</b><span>Lead in the UK, delivery in Pondicherry</span></div>
                   <div><b className="serif">Direct</b><span>Work with the founder, not an account manager</span></div>
                 </div>
@@ -117,8 +118,8 @@ export default function PracticePage() {
           <div className="wrap"><div className="grid">
             <div className="rowhead rv">
               <div className="num lab a">(03)</div>
-              <h2 className="serif">Global Capability. <span className="rust">Uninterrupted</span> Support.</h2>
-              <p className="sub">True operational agility requires seamless execution across borders. Salaro addresses this through a synchronised international ecosystem.</p>
+              <h2 className="serif">UK-led. <span className="rust">Built in Pondicherry.</span></h2>
+              <p className="sub">You work directly with Salar, the founder. Our Pondicherry team builds your site and has worked with us for years.</p>
             </div>
             <div className="content rv">
               <div className="loc">
@@ -127,9 +128,9 @@ export default function PracticePage() {
               </div>
               <div className="loc">
                 <span className="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12 H21 M12 3 a14 14 0 0 1 0 18 a14 14 0 0 1 0 -18"/></svg></span>
-                <div><h4 className="serif">International delivery team</h4><p>An international development team supports implementation, systems thinking, and thoughtful product care.</p></div>
+                <div><h4 className="serif">Our Pondicherry team</h4><p>Your site is built by our experienced Pondicherry team, who have worked with Salaro for years.</p></div>
               </div>
-              <div className="client-connection"><span>UK strategy</span><i aria-hidden="true"/><span>International delivery</span></div><p className="loc-note">By combining UK-led strategy with an international delivery team, we maintain a transparent and dependable workflow that keeps the work moving without unnecessary complexity.</p>
+              <div className="client-connection"><span>Salar leads your project</span><i aria-hidden="true"/><span>Pondicherry team builds it</span></div><p className="loc-note">You deal directly with Salar for the decisions and communication. Our established Pondicherry team handles the development and delivery.</p>
             </div>
           </div></div>
         </section>
@@ -207,9 +208,10 @@ export default function PracticePage() {
                 <div className="fbrand">Salaro</div>
                 <p>A UK-led digital consultancy. Practising since 1995.</p>
               </div>
-              <div className="fcol"><h5>Practice</h5><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/advise">Advise</a></div>
-              <div className="fcol"><h5>Work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><span>Guildford, Surrey</span><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+              <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
+              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
             </div>
             <div className="foot-bot">
               <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · Guildford, Surrey</span>

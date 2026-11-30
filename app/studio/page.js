@@ -430,7 +430,7 @@ const CASES = [
     name: 'Clever Botanics',
     tag: 'E-commerce · Wellness',
     url: 'https://cleverbotanics.com/',
-    body: "A UK CBD and hemp wellness brand selling across the UK and EU. We built and maintain their Shopify storefront — a large multi-category catalogue of flowers, oils, edibles, topicals and isolates, multi-currency checkout in GBP, EUR, CHF and USD, plus bundle, outlet, wholesale and affiliate flows. The store now carries over 2,400 five-star Trustpilot reviews.",
+    body: "A UK CBD and hemp wellness brand selling across the UK and EU. We built and maintain their Shopify storefront — a large multi-category catalogue of flowers, oils, edibles, topicals and isolates, multi-currency checkout in GBP, EUR, CHF and USD, plus bundle, outlet, wholesale and affiliate flows.",
   },
   {
     mono: 'HBM',
@@ -465,7 +465,7 @@ const CASES = [
     name: 'Eden Aromate',
     tag: 'Brand site · CBD wellness',
     url: 'https://edenaromata.com/',
-    body: "A premium CBD and CBG wellness brand offering oils, gummies and softgels made from Swiss organic hemp and independently lab-tested. We gave the brand a calm, editorial storefront built around a shop-by-need approach — better sleep, daily recovery, calm focus and active living — with clear format guidance and honest, UK-compliant product information. Fulfilment runs through Cleverbotanics, tying the brand into an established retailer carrying over 2,400 five-star reviews.",
+    body: "A premium CBD and CBG wellness brand offering oils, gummies and softgels made from Swiss organic hemp and independently lab-tested. We gave the brand a calm, editorial storefront built around a shop-by-need approach — better sleep, daily recovery, calm focus and active living — with clear format guidance and honest, UK-compliant product information. Fulfilment runs through Cleverbotanics, an established UK retailer.",
   },
 ];
 
@@ -547,8 +547,9 @@ export default function StudioPage() {
 
         <div className="topbar">
           <div className="wrap">
-            <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
-            <nav className="nav"><a href="https://salaro.com/practice">Practice</a><a href="https://salaro.com/work">Work</a><a href="https://salaro.com/studio" className="active">Studio</a><a href="https://salaro.com/writing">Writing</a><a href="https://salaro.com/contact">Contact</a></nav>
+            <a href="/" className="brand">Sala<span>ro</span></a>
+            <nav className="nav"><a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio" className="active">About</a><a href="/contact">Contact</a></nav>
+            <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
             <a href="tel:+447485222490" className="top-cta">Start a project</a>
           </div>
         </div>
@@ -715,9 +716,10 @@ export default function StudioPage() {
                 <div className="fbrand">Salaro</div>
                 <p>A UK-led digital consultancy. Practising since 1995.</p>
               </div>
-              <div className="fcol"><h5>Practice</h5><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/advise">Advise</a></div>
-              <div className="fcol"><h5>Work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="https://maps.google.com/?q=Guildford%2C%20Surrey">Guildford, Surrey</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+              <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
+              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
             </div>
             <div className="foot-bot">
               <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · Guildford, Surrey</span>

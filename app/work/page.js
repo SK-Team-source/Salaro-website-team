@@ -27,14 +27,14 @@ export default function WorkPage() {
     <div className="p-work work-showcase">
       <div className="topbar">
         <div className="wrap">
-          <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
+          <a href="/" className="brand">Sala<span>ro</span></a>
           <nav className="nav">
-            <a href="https://salaro.com/practice">Practice</a>
-            <a href="https://salaro.com/work" className="active">Work</a>
-            <a href="https://salaro.com/studio">Studio</a>
-            <a href="https://salaro.com/writing">Writing</a>
-            <a href="https://salaro.com/contact">Contact</a>
+            <a href="/practice">Services</a>
+            <a href="/work" className="active">Our Work</a>
+            <a href="/studio">About</a>
+            <a href="/contact">Contact</a>
           </nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
       </div>
@@ -258,12 +258,13 @@ export default function WorkPage() {
         <div className="cols">
           <div className="foot-top">
             <div>
-              <a href="https://salaro.com/" className="fbrand">Salaro</a>
+              <a href="/" className="fbrand">Salaro</a>
               <p>Strategy, product direction, and long-term platform care. Practising since 1995.</p>
             </div>
-            <div className="fcol"><h5>Sitemap</h5><a href="/practice">Practice</a><a href="/work">Work</a><a href="/studio">Studio</a><a href="/writing">Writing</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="tel:+447485222490">+44 7485 222490</a><a href="/contact">Start a project</a></div>
-            <div className="fcol"><h5>Legal</h5><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="tel:+447485222490">+44 7485 222490</a><a href="/contact">Get in touch</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
           </div>
           <div className="foot-bot">
             <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · Guildford, Surrey</span>

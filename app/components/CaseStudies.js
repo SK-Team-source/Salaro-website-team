@@ -12,6 +12,16 @@ export const caseStudies = [
     solution: 'A corporate site that brings its technical and financial offer into focus.',
   },
   {
+    name: 'Properties.co.uk',
+    type: 'Property directory',
+    url: 'https://properties.co.uk/',
+    image: '/images/portfolio/properties-co-uk.webp',
+    alt: 'Properties.co.uk property directory',
+    platform: 'Web directory',
+    challenge: 'Property professionals needed a searchable way to reach people across the UK.',
+    solution: 'A directory with specialist categories, location-based search and a scalable listings model.',
+  },
+  {
     name: 'Cleverbotanics',
     type: 'E-commerce',
     url: 'https://cleverbotanics.com/',
@@ -20,24 +30,13 @@ export const caseStudies = [
     platform: 'Shopify',
     challenge: 'A live wellness business needed a clear route through its product range.',
     solution: 'A Shopify storefront that supports the interactive commerce demo.',
-    outcome: 'The store carries 2,400+ five-star Trustpilot reviews.',
-  },
-  {
-    name: 'AskDroid',
-    type: 'Directory migration',
-    url: 'https://askdroid.com/',
-    image: '/images/portfolio/askdroid.webp',
-    alt: 'AskDroid directory platform',
-    platform: 'WordPress → Next.js on Vercel',
-    challenge: 'A WordPress directory needs a modern, maintainable foundation.',
-    solution: 'Migration to Next.js on Vercel is underway.',
-    status: 'In progress',
+    outcome: 'Our own wellness shop has over 2,400 five-star Trustpilot reviews.',
   },
   {
     name: 'Quantime',
     type: 'Content and interactive visualisations',
     url: 'https://quantime.uk/',
-    image: '/images/portfolio/quantime.png',
+    image: '/images/portfolio/quantime.webp',
     alt: 'Quantime website for an interactive physics book',
     platform: 'Next.js',
     challenge: 'A physics project needed a clear home for complex ideas and questions.',
@@ -57,8 +56,10 @@ export const caseStudies = [
 
 export default function CaseStudies() {
   return (
-    <div className="case-study-grid">
-      {caseStudies.map((study) => (
+    <>
+      <p className="case-study-intro">Our portfolio spans our own ventures and client work, built with the same care and practical delivery.</p>
+      <div className="case-study-grid">
+        {caseStudies.map((study) => (
         <a
           className="case-study-card"
           href={study.url}
@@ -93,13 +94,18 @@ export default function CaseStudies() {
             </div>
           </div>
         </a>
-      ))}
-      <a href="/contact" className="case-study-next">
-        <span className="case-study-next-mark" aria-hidden="true">+</span>
-        <span className="lab">Your project</span>
-        <h3 className="serif">Your project next.</h3>
-        <span className="case-study-link">Start a project <span aria-hidden="true">→</span></span>
-      </a>
-    </div>
+        ))}
+        <a href="/contact" className="case-study-next case-study-next-banner">
+          <div className="next-banner-copy">
+            <span className="lab">Your project</span>
+            <h3 className="serif">Your project next.</h3>
+          </div>
+          <div className="next-banner-services" aria-hidden="true">
+            <span>01 / Build</span><span>02 / Migrate</span><span>03 / Advise</span>
+          </div>
+          <span className="case-study-link">Start a project <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </>
   );
 }

@@ -11,8 +11,9 @@ export default function TermsPage() {
       <div className="p-legal terms-editorial">
       <div className="topbar">
         <div className="wrap">
-          <a href="https://salaro.com/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="https://salaro.com/practice">Practice</a><a href="https://salaro.com/work">Work</a><a href="https://salaro.com/studio">Studio</a><a href="https://salaro.com/writing">Writing</a><a href="https://salaro.com/contact">Contact</a></nav>
+          <a href="/" className="brand">Sala<span>ro</span></a>
+          <nav className="nav"><a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
       </div>
@@ -87,21 +88,26 @@ export default function TermsPage() {
               <p>A UK-led digital consultancy. Practising since 1995.</p>
             </div>
             <div className="fcol">
-              <h5>Pages</h5>
-              <a href="https://salaro.com/">Home</a>
-              <a href="/practice">Practice</a>
-              <a href="/work">Work</a>
-              <a href="/studio">Studio</a>
+              <h5>Services</h5>
+              <a href="/build">Websites</a>
+              <a href="/migrate">Migration</a>
+              <a href="/advise">Advice</a>
             </div>
             <div className="fcol">
-              <h5>Legal</h5>
-              <a href="/privacy">Privacy</a>
-              <a href="/terms">Terms</a>
+              <h5>Our Work</h5>
+              <a href="/work">Recent projects</a>
+              <a href="/archive">Project archive</a>
             </div>
             <div className="fcol">
-              <h5>Connect</h5>
+              <h5>About</h5>
+              <a href="/studio">Our team</a>
+              <a href="/writing">Writing</a>
+            </div>
+            <div className="fcol">
+              <h5>Contact</h5>
               <a href="mailto:team@salaro.com">team@salaro.com</a>
-              <a href="https://uk.linkedin.com/in/salaro">LinkedIn</a>
+              <a href="/contact">Get in touch</a>
+              <a href="/privacy">Privacy</a>
             </div>
           </div>
           <div className="foot-bot">
