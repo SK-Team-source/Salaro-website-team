@@ -5842,7 +5842,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
 }
 
 /* Practice — connected studio editorial hero */
-.p-practice>.hero{padding:clamp(32px,4vw,60px) 0 24px;background:radial-gradient(ellipse at 76% 42%,#dce7d9 0%,transparent 48%),linear-gradient(115deg,#faf6ee,#f4efe5 48%,#e9eee4)}
+.p-practice>.hero{padding:32px 0 24px;background:radial-gradient(ellipse at 76% 42%,#dce7d9 0%,transparent 48%),linear-gradient(115deg,#faf6ee,#f4efe5 48%,#e9eee4)}
 .p-practice>.hero::before{opacity:.13;background-size:44px 44px;animation:none}.p-practice>.hero::after{display:none}
 .p-practice>.hero .hero-copy h1{font-size:clamp(34px,4vw,64px);line-height:1.08;letter-spacing:-.035em}
 .p-practice>.hero .practice-hero-body{padding:12px 0 24px;align-self:center}.p-practice>.hero .hero-copy .sub{font-size:clamp(16px,1.2vw,19px);line-height:1.75;margin:20px 0 24px;max-width:56ch}
