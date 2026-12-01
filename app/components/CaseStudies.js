@@ -3,13 +3,12 @@ import Image from 'next/image';
 export const caseStudies = [
   {
     name: 'HBM Partners',
-    type: 'Professional services',
+    type: 'Business website',
     url: 'https://hbmpartners.fr/',
     image: '/images/portfolio/hbm-partners.webp',
     alt: 'HBM Partners corporate website',
     platform: 'Next.js',
-    challenge: 'A Paris finance boutique needed to explain complex advisory work clearly.',
-    solution: 'A corporate site that brings its technical and financial offer into focus.',
+    description: 'Technical due diligence and capital structuring for energy and critical mineral projects.',
   },
   {
     name: 'Properties.co.uk',
@@ -18,19 +17,16 @@ export const caseStudies = [
     image: '/images/portfolio/properties-co-uk.webp',
     alt: 'Properties.co.uk property directory',
     platform: 'Web directory',
-    challenge: 'Property professionals needed a searchable way to reach people across the UK.',
-    solution: 'A directory with specialist categories, location-based search and a scalable listings model.',
+    description: 'A UK property directory for agents, advisers and home-moving services, searchable by town, city or postcode.',
   },
   {
     name: 'Cleverbotanics',
-    type: 'E-commerce',
+    type: 'Online shop',
     url: 'https://cleverbotanics.com/',
     image: '/images/portfolio/clever-botanics.webp',
     alt: 'Cleverbotanics online store',
     platform: 'Shopify',
-    challenge: 'A live wellness business needed a clear route through its product range.',
-    solution: 'A Shopify storefront that supports the interactive commerce demo.',
-    outcome: 'Our own wellness shop has over 2,400 five-star Trustpilot reviews.',
+    description: 'A UK shop for CBD oils, hemp flowers and wellbeing products, with 2,400+ five-star Trustpilot reviews.',
   },
   {
     name: 'Quantime',
@@ -39,8 +35,7 @@ export const caseStudies = [
     image: '/images/portfolio/quantime.webp',
     alt: 'Quantime website for an interactive physics book',
     platform: 'Next.js',
-    challenge: 'A physics project needed a clear home for complex ideas and questions.',
-    solution: 'A content-led site bringing the project together with interactive visualisations.',
+    description: 'An interactive physics book exploring time, relativity and quantum theory.',
   },
   {
     name: 'Eco Green Cabins',
@@ -49,8 +44,7 @@ export const caseStudies = [
     image: '/images/portfolio/the-ecogreen-cabins.webp',
     alt: 'Eco Green Cabins product website',
     platform: 'Next.js',
-    challenge: 'A solar kit for garden cabins needed a focused product experience.',
-    solution: 'A product site explaining the cabin solar offer and its benefits.',
+    description: 'Non-penetrative solar and battery systems for garden rooms, studios and other outbuildings.',
   },
 ];
 
@@ -82,11 +76,7 @@ export default function CaseStudies() {
               <h3 className="serif">{study.name}</h3>
               <span className="lab">{study.type}</span>
             </div>
-            <dl className="case-study-facts">
-              <div><dt>Challenge</dt><dd>{study.challenge}</dd></div>
-              <div><dt>What we built</dt><dd>{study.solution}</dd></div>
-              {study.outcome && <div><dt>Outcome</dt><dd>{study.outcome}</dd></div>}
-            </dl>
+            <p className="case-study-description">{study.description}</p>
             <div className="case-study-footer">
               <span className="case-study-platform"><span className="lab">Platform</span>{study.platform}</span>
               {study.status && <span className="case-study-status">{study.status}</span>}

@@ -39,7 +39,7 @@ export default function WorkPage() {
         </div>
       </div>
 
-      <header className="hero drifting-field balanced-work-hero">
+      <header className="hero drifting-field balanced-work-hero editorial-gallery">
         <div className="wrap">
           <div className="hero-inner">
             <div className="hero-copy"><div className="hero-intro">
@@ -60,16 +60,13 @@ export default function WorkPage() {
             <div className="hero-viz">
               <div className={`cinema-portfolio ${playing && !hovered ? "is-playing" : ""}`}  onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
                 <div className="cinema-visual"><div className="cinema-top"><span className="lab">Selected projects</span><span className="lab">0{active+1} / 0{caseStudies.length}</span></div>
-                <div className="cinema-stage">
-                  <div className="cinema-grid" aria-hidden="true" />
-                  {[-1,0,1].map(offset => { const index=(active+offset+caseStudies.length)%caseStudies.length; const item=caseStudies[index]; return <div key={item.name} className={`cinema-panel ${offset===0?'front':offset<0?'back-left':'back-right'}`}>
-                    {offset===0 ? <a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${item.name}`}><Image src={item.image} alt={item.alt} width={800} height={450} sizes="(max-width: 920px) 80vw, 45vw" priority={index===0}/></a> : <button type="button" onClick={()=>setActive(index)} aria-label={`Show ${item.name}`}><Image src={item.image} alt="" width={800} height={450} sizes="25vw"/></button>}
-                  </div> })}
-                  <span className="cinema-corner tl"/><span className="cinema-corner br"/>
+                <div className="editorial-screen" key={project.name}>
+                  <div className="editorial-browser"><span aria-hidden="true">● ● ●</span><span>{project.name}</span><a href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${project.name}`}>↗</a></div>
+                  <a className="editorial-preview" href={project.url} target="_blank" rel="noopener noreferrer"><Image src={project.image} alt={project.alt} width={800} height={450} sizes="(max-width: 920px) 94vw, 58vw" priority={active===0}/></a>
                 </div>
                 </div><div className="cinema-bottom"><div className="cinema-progress" aria-hidden="true"><i key={active}/></div>
-                <div className="cinema-details"><div key={project.name} className="cinema-copy"><h2 className="serif">{project.name}</h2><p>{project.solution}</p><span className="lab">{project.platform}{project.status ? ` · ${project.status}` : ''}</span> <a className="cinema-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit site ↗</a></div><div className="cinema-controls"><button type="button" aria-label="Previous project" onClick={()=>setActive(i=>(i+caseStudies.length-1)%caseStudies.length)}>←</button><button type="button" aria-label={playing?'Pause slideshow':'Play slideshow'} onClick={()=>setPlaying(p=>!p)}>{playing?'Ⅱ':'▷'}</button><button type="button" aria-label="Next project" onClick={()=>setActive(i=>(i+1)%caseStudies.length)}>→</button></div></div>
-                <div className="cinema-index">{caseStudies.map((item,i)=><button key={item.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)}><span>0{i+1}</span>{item.name}</button>)}</div>
+                <div className="cinema-details"><div key={project.name} className="cinema-copy"><h2 className="serif">{project.name}</h2><p>{project.description}</p><span className="lab">{project.platform}{project.status ? ` · ${project.status}` : ''}</span> <a className="cinema-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit site ↗</a></div><div className="cinema-controls"><button type="button" aria-label="Previous project" onClick={()=>setActive(i=>(i+caseStudies.length-1)%caseStudies.length)}>←</button><button type="button" aria-label={playing?'Pause slideshow':'Play slideshow'} onClick={()=>setPlaying(p=>!p)}>{playing?'Ⅱ':'▷'}</button><button type="button" aria-label="Next project" onClick={()=>setActive(i=>(i+1)%caseStudies.length)}>→</button></div></div>
+                <div className="editorial-thumbs">{caseStudies.map((item,i)=><button key={item.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)}><Image src={item.image} alt="" width={160} height={90} sizes="(max-width: 600px) 25vw, 12vw"/><span>{item.name}</span></button>)}</div>
               </div></div>
             </div>
           </div>
@@ -100,7 +97,7 @@ export default function WorkPage() {
       <section className="row work-case-studies" id="case-studies">
         <div className="wrap">
           <div className="rowhead rv">
-            <div className="num lab a">Selected work</div>
+            <div className="num lab a">Our work</div>
             <h2 className="serif">Real sites. <span className="rust">Clear decisions.</span></h2>
           </div>
           <div className="rv"><CaseStudies /></div>

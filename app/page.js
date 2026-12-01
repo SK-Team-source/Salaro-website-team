@@ -65,7 +65,7 @@ export default function HomePage() {
   }
 
   return (
-    <div className="p-home">
+    <div className="p-home home-signature">
         <PhpNoticeBar />
         <div className="topbar">
           <div className="wrap">
@@ -116,18 +116,21 @@ export default function HomePage() {
 
             <div className="hero-right">
               <div className="hero-kicker"><span></span> BUILD · MIGRATE · ADVISE</div>
-              <h1 className="serif"><span className="hero-reveal-part">Websites, stores and AI tools —</span>{" "}<em className="it hero-reveal-part">built by people</em>{" "}<span className="hero-reveal-part">who've been doing this since 1995.</span></h1>
-              <p className="sub">Salaro is a UK-led studio building websites, online stores and AI tools for growing businesses. You deal directly with Salar, the founder; your site is built by our Pondicherry team, who have worked with us for years. We also move ageing PHP sites onto modern, secure hosting.</p>
+              <h1 className="serif"><span className="hero-reveal-part">Websites, online shops and AI tools —</span>{" "}<em className="it hero-reveal-part">built by people</em>{" "}<span className="hero-reveal-part">who've done this for 30 years.</span></h1>
+              <p className="sub">We're a small team. You deal directly with the founder, from the first call to launch day and after.</p>
               <div className="actions">
                 <a href="/contact" className="btn-line">Get a free website check <span className="arw" aria-hidden="true"><svg className="arw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
                 <a href="tel:+447485222490" className="direct-call">
                   <span className="direct-call-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.26a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.69A2 2 0 0 1 22 16.92z"/><path d="M15 2a7 7 0 0 1 7 7M15 6a3 3 0 0 1 3 3"/></svg></span>
-                  <span className="direct-call-content"><span>Prefer to talk?</span><strong>07485 222490</strong></span><span className="direct-call-arrow" aria-hidden="true">↗</span>
+                  <span className="direct-call-content"><span>Or call</span><strong>07485 222490</strong></span><span className="direct-call-arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
-
+              <div className="signature-proof" aria-label="Salaro at a glance">
+                <div><strong>30+</strong><span>Years in software and the web</span></div>
+                <div><strong>Nearly 1,000</strong><span>Websites built since 1995</span></div>
+                <div><strong>Direct</strong><span>Access to the founder</span></div>
+              </div>
             </div>
-
           </div></div>
         </header>
 
@@ -135,30 +138,30 @@ export default function HomePage() {
           <div className="wrap">
             <div className="php-migration-head">
               <div className="php-migration-copy">
-                <div className="eyebrow lab a">Migrate</div>
-                <h2 className="serif">Still running an old PHP site? <span className="it">Let’s move it somewhere safe.</span></h2>
-                <p>Many business sites still rely on PHP code that has not been maintained for years. We rebuild your site for fast, secure modern hosting. Your content and design come with you, and we plan redirects to protect search visibility.</p>
+                <div className="eyebrow lab a">Is your website getting old?</div>
+                <h2 className="serif">Slow, hard to update, or <span className="it">nobody looks after it?</span></h2>
+                <p>Many business websites still run on old code that is difficult to maintain and can create security risks. We rebuild your site on fast, secure modern hosting, bringing your words, pictures and search visibility with you.</p>
                 <div className="php-migration-price php-price-feature">
                   <span className="php-price-kicker">PHP migration · Starting from</span>
                   <div className="php-price-grid"><div className="php-price-amount"><strong>£300</strong><span>Basic PHP migrations</span></div><div className="php-price-description"><b>Free initial audit</b><p>Existing bespoke applications are quoted individually after a free audit.</p></div></div>
                   <div className="php-price-foot"><span aria-hidden="true">✓</span> Clear pricing · Modern hosting</div>
                 </div>
-                <a href="/contact" className="btn-line">Get a free PHP site audit <span className="arw">→</span></a>
+                <a href="/contact" className="btn-line">Get a free website check <span className="arw">→</span></a>
               </div>
               <div className="php-stack" aria-label="From a slow, ageing website to a fast, modern website">
-                <div className="php-stack-card php-stack-old"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><g stroke="currentColor" strokeOpacity=".5" fill="none"><path d="M22 47H198V66H22Z M22 76H76V122H22Z M86 76H198 M86 87H185 M86 98H193 M86 109H160"/><path className="php-art-pulse" d="M91 120h18l5-8 7 15 6-7h25" strokeWidth="2"/></g></svg><span className="lab">Before</span><strong>Slow, ageing website</strong><small>Hard to update · uncertain hosting</small><i aria-hidden="true">…</i></div>
+                <div className="php-stack-card php-stack-old"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><g stroke="currentColor" strokeOpacity=".5" fill="none"><path d="M22 47H198V66H22Z M22 76H76V122H22Z M86 76H198 M86 87H185 M86 98H193 M86 109H160"/><path className="php-art-pulse" d="M91 120h18l5-8 7 15 6-7h25" strokeWidth="2"/></g></svg><span className="lab">Before</span><strong>Old site</strong><small>Slow to load · hard to update · security risks</small><i aria-hidden="true">…</i></div>
                 <span className="php-stack-arrow" aria-hidden="true"><span>→</span></span>
-                <div className="php-stack-card php-stack-new"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><rect x="21" y="42" width="178" height="38" rx="3" fill="#dce9df"/><path d="M31 53h64M31 62h45" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/><path className="php-art-pulse" d="M128 67l12-10 12 4 22-15 13 3" fill="none" stroke="currentColor" strokeWidth="2"/><g fill="#e4ebe2" stroke="currentColor" strokeOpacity=".25"><rect x="21" y="89" width="54" height="33" rx="3"/><rect x="83" y="89" width="54" height="33" rx="3"/><rect x="145" y="89" width="54" height="33" rx="3"/></g></svg><span className="lab">After</span><strong>Fast, modern website</strong><small>Secure hosting · easier to manage</small><i aria-hidden="true">✓</i></div>
+                <div className="php-stack-card php-stack-new"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><rect x="21" y="42" width="178" height="38" rx="3" fill="#dce9df"/><path d="M31 53h64M31 62h45" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/><path className="php-art-pulse" d="M128 67l12-10 12 4 22-15 13 3" fill="none" stroke="currentColor" strokeWidth="2"/><g fill="#e4ebe2" stroke="currentColor" strokeOpacity=".25"><rect x="21" y="89" width="54" height="33" rx="3"/><rect x="83" y="89" width="54" height="33" rx="3"/><rect x="145" y="89" width="54" height="33" rx="3"/></g></svg><span className="lab">After</span><strong>New site</strong><small>Secure hosting · easier to manage</small><i aria-hidden="true">✓</i></div>
               </div>
             </div>
             <div className="php-includes">
               <div className="eyebrow lab a">What’s included</div>
               <ol>
-                <li><span>01</span><div><h3>Free audit</h3><p>We review your current site, hosting and risks, then send a short written report.</p></div></li>
-                <li><span>02</span><div><h3>Fixed quote</h3><p>One price for the move, agreed up front.</p></div></li>
+                <li><span>01</span><div><h3>Free check</h3><p>We review your current site, hosting and risks, then send a short written report.</p></div></li>
+                <li><span>02</span><div><h3>Fixed price</h3><p>One price, agreed up front. No surprises.</p></div></li>
                 <li><span>03</span><div><h3>Rebuild</h3><p>We rebuild your site on a modern framework, keeping your look, pages and URLs.</p></div></li>
                 <li><span>04</span><div><h3>Switch-over</h3><p>Redirects, SEO checks and a carefully planned launch to keep disruption to a minimum.</p></div></li>
-                <li><span>05</span><div><h3>Hosting &amp; site care</h3><p>Hosting is £10/month in our account or £20/month in your own environment. Site support and management is £10/month.</p></div></li>
+                <li><span>05</span><div><h3>Looked after</h3><p>Hosting is £10/month in our Vercel account or £20/month in your own environment. Site support and management is £10/month.</p></div></li>
               </ol>
             </div>
           </div>
@@ -171,9 +174,12 @@ export default function HomePage() {
   <div className="wrap">
     <div className="eyebrow lab a rv">What we build</div>
 
-    <h2 className="serif rv">
+    <div className="svc-heading-price rv">
+    <h2 className="serif">
       Everything works on <span className="it">phone, tablet and computer.</span>
     </h2>
+      <a href="/build#web" className="svc-heading-offer"><span className="svc-heading-offer-copy"><span className="lab">Website development</span><span>Basic websites from</span></span><strong>£300</strong><span className="svc-heading-arrow" aria-hidden="true">↗</span></a>
+    </div>
 
     <div className="svc-grid rv">
 
@@ -181,12 +187,9 @@ export default function HomePage() {
         <div className="svc-visual"><div className="idx serif">01</div></div>
         <CapabilityDemo type={0} />
         <div className="kind lab a">Development</div>
-        <h3 className="serif"><span className="it">Web</span> Experiences.</h3>
-        <p>
-          High-performance websites and custom web applications designed for
-          speed, accessibility, and long-term growth.
-        </p>
-        <div className="svc-price-offer"><span className="svc-price-label">Basic websites from</span><strong>£300</strong></div>
+        <h3 className="serif">Websites</h3>
+        <p>Fast, easy to read, and easy to find on Google.</p>
+        <p className="svc-price"><strong>From £300</strong></p>
         <a href="/build#web" className="arwlink">
           Learn More <span className="arw">→</span>
         </a>
@@ -196,11 +199,9 @@ export default function HomePage() {
         <div className="svc-visual"><div className="idx serif">02</div></div>
         <CapabilityDemo type={1} />
         <div className="kind lab a">Commerce</div>
-        <h3 className="serif"><span className="it">E-commerce</span> Platforms.</h3>
-        <p>
-          Custom online stores that simplify purchasing, improve conversions,
-          and grow alongside your business.
-        </p>
+        <h3 className="serif">Online shops</h3>
+        <p>Shopify or custom, with card and PayPal payments.</p>
+        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#commerce" className="arwlink">
           Learn More <span className="arw">→</span>
         </a>
@@ -210,11 +211,9 @@ export default function HomePage() {
         <div className="svc-visual"><div className="idx serif">03</div></div>
         <CapabilityDemo type={2} />
         <div className="kind lab a">Mobile</div>
-        <h3 className="serif"><span className="it">Apps</span> & Platforms.</h3>
-        <p>
-          Native and cross-platform mobile applications built with exceptional
-          performance, usability, and scalability.
-        </p>
+        <h3 className="serif">Mobile apps</h3>
+        <p>iPhone and Android apps for your customers or staff.</p>
+        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#apps" className="arwlink">
           Learn More <span className="arw">→</span>
         </a>
@@ -224,11 +223,9 @@ export default function HomePage() {
         <div className="svc-visual"><div className="idx serif">04</div></div>
         <CapabilityDemo type={3} />
         <div className="kind lab a">Intelligence</div>
-        <h3 className="serif"><span className="it">AI</span> Solutions.</h3>
-        <p>
-          AI-powered automation, intelligent workflows, chatbots, and data
-          solutions that deliver measurable business value.
-        </p>
+        <h3 className="serif">AI helpers</h3>
+        <p>Chatbots and automation that save you hours of admin.</p>
+        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#ai" className="arwlink">
           Learn More <span className="arw">→</span>
         </a>
@@ -242,7 +239,7 @@ export default function HomePage() {
         <section className="clients band selected-work-v26">
           <div className="wrap rv">
             <div className="eyebrow lab a">Our work</div>
-            <h2 className="serif">A few businesses and platforms we’ve <span className="it">built</span>.</h2>
+            <h2 className="serif">We build and run <span className="it">our own businesses</span> on the same technology we sell you.</h2>
               <CaseStudies />
           </div>
         </section>
@@ -312,6 +309,10 @@ export default function HomePage() {
                 <div className="eyebrow lab a">Contact</div>
                 <h2 className="serif">Get your <em className="contact-em">free website check.</em></h2>
                 <p>Tell us your web address. We’ll take a look and get back to you. There’s no obligation.</p>
+                <div className="home-contact-review">
+                  <span className="lab">What we’ll check</span>
+                  <p>We’ll look at how clearly your site explains your offer, how it works on mobile and whether visitors know what to do next.</p>
+                </div>
                 <div className="home-contact-details">
                   <div><span className="contact-method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a15 15 0 0 1-7-7l2-2z"/></svg></span><span>Call</span><a href="tel:+447485222490">07485 222490</a></div>
                   <div><span className="contact-method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 5h18v14H3z M3 5l9 8 9-8"/></svg></span><span>Email</span><a href="mailto:hello@salaro.com">hello@salaro.com</a></div>
