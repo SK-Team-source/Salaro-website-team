@@ -1,46 +1,38 @@
-# Salaro — Next.js site
+# Salaro website
 
-A six-page marketing site (Home, Practice, Work, Studio, Writing, Contact) for the
-fictional AI-native web consultancy **Salaro**, built with the Next.js App Router.
+The Salaro marketing site is built with Next.js 14 and the App Router.
 
-## Stack
-- Next.js 14 (App Router)
-- Plain JavaScript — every component is a `.js` file (no TypeScript / `.tsx`)
-- A single global stylesheet: `app/globals.css`
-- No CSS-in-JS and no CSS Modules
+## Run locally
 
-## Getting started
 ```bash
 npm install
 npm run dev
 ```
-Then open http://localhost:3000
 
-Build for production:
-```bash
-npm run build
-npm run start
-```
+Open http://localhost:3000. Build for production with `npm run build`.
 
-## Structure
-```
-app/
-  layout.js          Root layout, imports globals.css
-  globals.css        All styles. Each page's rules are scoped under a
-                     page class (.p-home, .p-work, ...) so nothing collides.
-  page.js            Home
-  practice/page.js
-  work/page.js
-  studio/page.js
-  writing/page.js
-  contact/page.js
-```
+## Contact enquiries
 
-## Notes
-- Each page is a Client Component (`'use client'`) because the original
-  scroll-reveal, chart animations, carousel and accordion behaviour run in a
-  `useEffect` after mount.
-- Fonts (Fraunces, Instrument Sans, JetBrains Mono) load from Google Fonts via an
-  `@import` at the top of `globals.css`.
-- All hero data-visualisations are hand-built with CSS/SVG and respect
-  `prefers-reduced-motion`.
+The homepage and `/contact` use the same form. Submissions are sent through Resend to **hello@salaro.com**. The notification
+includes the sender’s name, email, optional phone number, optional current
+website and message. A confirmation email is also attempted for the sender.
+The visitor is told to expect a reply within one working day.
+
+Set `RESEND_API_KEY` in the deployment environment for the contact endpoint to
+send email. The sending domain must be configured and verified with Resend.
+Without that key, the endpoint responds with an explicit service-unavailable
+error instead of reporting a successful submission.
+
+## Routes
+
+- `/` — Homepage
+- `/practice` — Services overview
+- `/migrate` — Website migration
+- `/build` — Website and product development
+- `/advise` — Digital advice
+- `/work` — Case studies
+- `/archive` — Archive notice; project details are withheld pending approval
+- `/studio` — About Salaro
+- `/contact` — Contact form
+- `/privacy`, `/cookies`, `/terms` — Legal pages
+- `/writing` — Hidden until articles are ready

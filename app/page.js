@@ -2,14 +2,12 @@
 import { useEffect, useState } from 'react';
 import CapabilityDemo from './components/CapabilityDemo';
 import CaseStudies from './components/CaseStudies';
-import PhpNoticeBar from './components/PhpNoticeBar';
+import ContactForm from './components/ContactForm';
 
 export default function HomePage() {
   const [activeStage, setActiveStage] = useState(0);
   const [stagePaused, setStagePaused] = useState(false);
   const [stageFocused, setStageFocused] = useState(false);
-  const [contactForm, setContactForm] = useState({ name: '', email: '', website: '' });
-  const [contactStatus, setContactStatus] = useState('idle');
   useEffect(() => {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     let timer;
@@ -36,41 +34,12 @@ export default function HomePage() {
     return () => { io.disconnect(); motionObserver?.disconnect(); };
   }, []);
 
-  async function handleContactSubmit(event) {
-    event.preventDefault();
-    setContactStatus('sending');
-    const website = contactForm.website.trim();
-    const message = `I’d like a free website check.${website ? ` Website: ${website}` : ' I do not have a website yet.'}`;
-
-    try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: contactForm.name,
-          email: contactForm.email,
-          company: '',
-          message,
-        }),
-      });
-      setContactStatus(response.ok ? 'sent' : 'error');
-    } catch {
-      setContactStatus('error');
-    }
-  }
-
-  function updateContactField(field, value) {
-    setContactForm(form => ({ ...form, [field]: value }));
-    setContactStatus(status => status === 'error' ? 'idle' : status);
-  }
-
   return (
     <div className="p-home home-signature">
-        <PhpNoticeBar />
         <div className="topbar">
           <div className="wrap">
             <a href="/" className="brand">Sala<span>ro</span></a>
-            <nav id="home-navigation" className="nav"><a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+            <nav id="home-navigation" className="nav"><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
             <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
             <a href="/contact" className="top-cta">Start a project</a>
           </div>
@@ -110,24 +79,24 @@ export default function HomePage() {
           <div className="wrap"><div className="grid">
             <div className="hero-left">
               <span className="lab a">A UK-led digital consultancy</span>
-              <span className="lab">Practising since 1995</span>
+              <span className="lab">UK-led consultancy</span>
               <EngineeringHero />
             </div>
 
             <div className="hero-right">
               <div className="hero-kicker"><span></span> BUILD · MIGRATE · ADVISE</div>
-              <h1 className="serif"><span className="hero-reveal-part">Websites, online shops and AI tools —</span>{" "}<em className="it hero-reveal-part">built by people</em>{" "}<span className="hero-reveal-part">who've done this for 30 years.</span></h1>
+              <h1 className="serif"><span className="hero-reveal-part">Websites, online shops and AI tools —</span>{" "}<em className="it hero-reveal-part">built by people</em>{" "}<span className="hero-reveal-part">working together.</span></h1>
               <p className="sub">We're a small team. You deal directly with the founder, from the first call to launch day and after.</p>
               <div className="actions">
-                <a href="/contact" className="btn-line">Get a free website check <span className="arw" aria-hidden="true"><svg className="arw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+                <a href="/contact" className="btn-line">Discuss your project <span className="arw" aria-hidden="true"><svg className="arw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
                 <a href="tel:+447485222490" className="direct-call">
                   <span className="direct-call-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.26a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.69A2 2 0 0 1 22 16.92z"/><path d="M15 2a7 7 0 0 1 7 7M15 6a3 3 0 0 1 3 3"/></svg></span>
                   <span className="direct-call-content"><span>Or call</span><strong>07485 222490</strong></span><span className="direct-call-arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
               <div className="signature-proof" aria-label="Salaro at a glance">
-                <div><strong>30+</strong><span>Years in software and the web</span></div>
-                <div><strong>Nearly 1,000</strong><span>Websites built since 1995</span></div>
+                <div><strong>UK-led</strong><span>Business and project leadership</span></div>
+                <div><strong>India</strong><span>Experienced delivery team</span></div>
                 <div><strong>Direct</strong><span>Access to the founder</span></div>
               </div>
             </div>
@@ -141,27 +110,23 @@ export default function HomePage() {
                 <div className="eyebrow lab a">Is your website getting old?</div>
                 <h2 className="serif">Slow, hard to update, or <span className="it">nobody looks after it?</span></h2>
                 <p>Many business websites still run on old code that is difficult to maintain and can create security risks. We rebuild your site on fast, secure modern hosting, bringing your words, pictures and search visibility with you.</p>
-                <div className="php-migration-price php-price-feature">
-                  <span className="php-price-kicker">PHP migration · Starting from</span>
-                  <div className="php-price-grid"><div className="php-price-amount"><strong>£300</strong><span>Basic PHP migrations</span></div><div className="php-price-description"><b>Free initial audit</b><p>Existing bespoke applications are quoted individually after a free audit.</p></div></div>
-                  <div className="php-price-foot"><span aria-hidden="true">✓</span> Clear pricing · Modern hosting</div>
-                </div>
-                <a href="/contact" className="btn-line">Get a free website check <span className="arw">→</span></a>
+                <p>We review the work, agree the scope and send a written proposal before anything starts.</p>
+                <a href="/contact" className="btn-line">Discuss a website migration <span className="arw">→</span></a>
               </div>
               <div className="php-stack" aria-label="From a slow, ageing website to a fast, modern website">
-                <div className="php-stack-card php-stack-old"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><g stroke="currentColor" strokeOpacity=".5" fill="none"><path d="M22 47H198V66H22Z M22 76H76V122H22Z M86 76H198 M86 87H185 M86 98H193 M86 109H160"/><path className="php-art-pulse" d="M91 120h18l5-8 7 15 6-7h25" strokeWidth="2"/></g></svg><span className="lab">Before</span><strong>Old site</strong><small>Slow to load · hard to update · security risks</small><i aria-hidden="true">…</i></div>
+                <div className="php-stack-card php-stack-old"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><g stroke="currentColor" strokeOpacity=".5" fill="none"><path d="M22 47H198V66H22Z M22 76H76V122H22Z M86 76H198 M86 87H185 M86 98H193 M86 109H160"/><path className="php-art-pulse" d="M91 120h18l5-8 7 15 6-7h25" strokeWidth="2"/></g></svg><span className="lab">Current</span><strong>Existing website</strong><small>Slow to load · hard to update · security risks</small><i aria-hidden="true">…</i></div>
                 <span className="php-stack-arrow" aria-hidden="true"><span>→</span></span>
-                <div className="php-stack-card php-stack-new"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><rect x="21" y="42" width="178" height="38" rx="3" fill="#dce9df"/><path d="M31 53h64M31 62h45" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/><path className="php-art-pulse" d="M128 67l12-10 12 4 22-15 13 3" fill="none" stroke="currentColor" strokeWidth="2"/><g fill="#e4ebe2" stroke="currentColor" strokeOpacity=".25"><rect x="21" y="89" width="54" height="33" rx="3"/><rect x="83" y="89" width="54" height="33" rx="3"/><rect x="145" y="89" width="54" height="33" rx="3"/></g></svg><span className="lab">After</span><strong>New site</strong><small>Secure hosting · easier to manage</small><i aria-hidden="true">✓</i></div>
+                <div className="php-stack-card php-stack-new"><svg className="php-browser-art" viewBox="0 0 220 144" aria-hidden="true"><rect x="8" y="8" width="204" height="128" rx="5" fill="#fffdf8" stroke="currentColor" strokeOpacity=".45"/><path d="M8 29H212" stroke="currentColor" strokeOpacity=".35"/><g fill="currentColor" opacity=".6"><circle cx="20" cy="19" r="2.5"/><circle cx="29" cy="19" r="2.5"/><circle cx="38" cy="19" r="2.5"/></g><rect x="21" y="42" width="178" height="38" rx="3" fill="#dce9df"/><path d="M31 53h64M31 62h45" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/><path className="php-art-pulse" d="M128 67l12-10 12 4 22-15 13 3" fill="none" stroke="currentColor" strokeWidth="2"/><g fill="#e4ebe2" stroke="currentColor" strokeOpacity=".25"><rect x="21" y="89" width="54" height="33" rx="3"/><rect x="83" y="89" width="54" height="33" rx="3"/><rect x="145" y="89" width="54" height="33" rx="3"/></g></svg><span className="lab">Proposed</span><strong>New site</strong><small>Secure hosting · easier to manage</small><i aria-hidden="true">✓</i></div>
               </div>
             </div>
             <div className="php-includes">
               <div className="eyebrow lab a">What’s included</div>
               <ol>
-                <li><span>01</span><div><h3>Free check</h3><p>We review your current site, hosting and risks, then send a short written report.</p></div></li>
-                <li><span>02</span><div><h3>Fixed price</h3><p>One price, agreed up front. No surprises.</p></div></li>
+                <li><span>01</span><div><h3>Initial review</h3><p>We review your current site, hosting and risks, then send a short written report.</p></div></li>
+                <li><span>02</span><div><h3>Written proposal</h3><p>Scope, timing and costs are agreed before work starts.</p></div></li>
                 <li><span>03</span><div><h3>Rebuild</h3><p>We rebuild your site on a modern framework, keeping your look, pages and URLs.</p></div></li>
                 <li><span>04</span><div><h3>Switch-over</h3><p>Redirects, SEO checks and a carefully planned launch to keep disruption to a minimum.</p></div></li>
-                <li><span>05</span><div><h3>Looked after</h3><p>Hosting is £10/month in our Vercel account or £20/month in your own environment. Site support and management is £10/month.</p></div></li>
+                <li><span>05</span><div><h3>Ongoing care</h3><p>Hosting and support options are agreed in the written proposal.</p></div></li>
               </ol>
             </div>
           </div>
@@ -178,7 +143,7 @@ export default function HomePage() {
     <h2 className="serif">
       Everything works on <span className="it">phone, tablet and computer.</span>
     </h2>
-      <a href="/build#web" className="svc-heading-offer"><span className="svc-heading-offer-copy"><span className="lab">Website development</span><span>Basic websites from</span></span><strong>£300</strong><span className="svc-heading-arrow" aria-hidden="true">↗</span></a>
+      <a href="/build#web" className="svc-heading-offer"><span className="svc-heading-offer-copy"><span className="lab">Website development</span><span>Scoped to your needs</span></span><span className="svc-heading-arrow" aria-hidden="true">↗</span></a>
     </div>
 
     <div className="svc-grid rv">
@@ -189,9 +154,8 @@ export default function HomePage() {
         <div className="kind lab a">Development</div>
         <h3 className="serif">Websites</h3>
         <p>Fast, easy to read, and easy to find on Google.</p>
-        <p className="svc-price"><strong>From £300</strong></p>
         <a href="/build#web" className="arwlink">
-          Learn More <span className="arw">→</span>
+          Website development details <span className="arw">→</span>
         </a>
       </div>
 
@@ -201,9 +165,8 @@ export default function HomePage() {
         <div className="kind lab a">Commerce</div>
         <h3 className="serif">Online shops</h3>
         <p>Shopify or custom, with card and PayPal payments.</p>
-        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#commerce" className="arwlink">
-          Learn More <span className="arw">→</span>
+          Online shop details <span className="arw">→</span>
         </a>
       </div>
 
@@ -213,9 +176,8 @@ export default function HomePage() {
         <div className="kind lab a">Mobile</div>
         <h3 className="serif">Mobile apps</h3>
         <p>iPhone and Android apps for your customers or staff.</p>
-        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#apps" className="arwlink">
-          Learn More <span className="arw">→</span>
+          Mobile app development details <span className="arw">→</span>
         </a>
       </div>
 
@@ -225,9 +187,8 @@ export default function HomePage() {
         <div className="kind lab a">Intelligence</div>
         <h3 className="serif">AI helpers</h3>
         <p>Chatbots and automation that save you hours of admin.</p>
-        <p className="svc-price"><strong>Quoted per project</strong></p>
         <a href="/build#ai" className="arwlink">
-          Learn More <span className="arw">→</span>
+          AI tools details <span className="arw">→</span>
         </a>
       </div>
 
@@ -250,7 +211,7 @@ export default function HomePage() {
           <div className="wrap">
             <div className="head-row rv">
               <h2 className="serif">How we <span className="it">work</span>.</h2>
-              <p className="desc">You know what happens next at every stage: we agree the plan and price, show you the design, build in the open, then launch and support the site.</p>
+              <p className="desc">You know what happens next at every stage: we agree the scope, show you the design, build in the open, then prepare for launch.</p>
             </div>
             <div className="pipe-markers">
               <span className="lab a">You stay in the loop</span>
@@ -281,23 +242,20 @@ export default function HomePage() {
               <div className="home-about-intro">
                 <div className="eyebrow lab a">Who you’ll work with</div>
                 <h2 className="serif">One person to talk to. <span className="it">A team that’s been with us for years.</span></h2>
-                <p className="home-about-copy">You deal with Salar directly, here in Surrey. Your site is built by our development team in Pondicherry, India, who have worked with us since the 2000s. Together, we’ve built nearly 1,000 websites since 1995.</p>
+                <p className="home-about-copy">Salar Golestanian leads the business from the UK. Our delivery team in India works with him to design, build and support websites and digital products.</p>
                 <div className="home-founder">
                   <span className="home-founder-mark" aria-hidden="true">SG</span>
-                  <span className="home-founder-bio"><strong>Salar Golestanian</strong><span>Founder · 30+ years in software and the web</span></span>
+                  <span className="home-founder-bio"><strong>Salar Golestanian</strong><span>Founder · UK business lead</span></span>
                 </div>
               </div>
               <ol className="home-about-steps" aria-label="What to expect">
                 <li><span className="home-about-number"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z M8 9h8 M8 12h5"/></svg><small>01</small></span><div><h3>We talk</h3><p>A free call to understand your business and what you need.</p></div></li>
-                <li><span className="home-about-number"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z M9 8h6 M9 12h6 M9 16h4"/></svg><small>02</small></span><div><h3>You get a fixed price</h3><p>A clear plan and one price, before any work starts.</p></div></li>
+                <li><span className="home-about-number"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z M9 8h6 M9 12h6 M9 16h4"/></svg><small>02</small></span><div><h3>We agree the scope</h3><p>You review the plan before any work starts.</p></div></li>
                 <li><span className="home-about-number"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z M3 9h18 M7 14h4 M14 12h4v4h-4z"/></svg><small>03</small></span><div><h3>You see it first</h3><p>You approve the design before we build it.</p></div></li>
                 <li><span className="home-about-number"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6 M4 21h16"/></svg><small>04</small></span><div><h3>We launch, and stay</h3><p>We go live, then keep your site fast, safe and up to date.</p></div></li>
               </ol>
             </div>
-            <figure className="home-about-testimonial">
-              <blockquote className="serif">Salaro helped us clarify the brief, sharpen the experience, and ship something that feels like a <em>real product</em> — not a patchwork of requests.</blockquote>
-              <figcaption><strong>Rachel Morrow</strong><span>Managing Director · HBM Partners</span></figcaption>
-            </figure>
+            <p className="home-about-copy">You work with Salar in the UK and our delivery team in India, with clear communication throughout.</p>
           </div>
         </section>
 
@@ -307,11 +265,11 @@ export default function HomePage() {
             <div className="home-contact-grid">
               <div className="home-contact-copy">
                 <div className="eyebrow lab a">Contact</div>
-                <h2 className="serif">Get your <em className="contact-em">free website check.</em></h2>
-                <p>Tell us your web address. We’ll take a look and get back to you. There’s no obligation.</p>
+                <h2 className="serif">Tell us about <em className="contact-em">your project.</em></h2>
+                <p>Share what you’re planning, what you need help with, and how to reach you.</p>
                 <div className="home-contact-review">
-                  <span className="lab">What we’ll check</span>
-                  <p>We’ll look at how clearly your site explains your offer, how it works on mobile and whether visitors know what to do next.</p>
+                  <span className="lab">What happens next</span>
+                  <p>Your enquiry goes to hello@salaro.com. We’ll reply within one working day.</p>
                 </div>
                 <div className="home-contact-details">
                   <div><span className="contact-method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a15 15 0 0 1-7-7l2-2z"/></svg></span><span>Call</span><a href="tel:+447485222490">07485 222490</a></div>
@@ -319,24 +277,8 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="home-contact-form-wrap">
-                <div className="contact-form-heading"><span className="lab">Website review</span><span className="contact-free-label">Free · No obligation</span></div>
-                {contactStatus === 'sent' ? (
-                  <div className="home-contact-success" role="status">
-                    <h3 className="serif">Thanks — we’ve got your request.</h3>
-                    <p>We’ll review the details and get back to you shortly.</p>
-                  </div>
-                ) : (
-                  <form className="home-contact-form" onSubmit={handleContactSubmit}>
-                    <label htmlFor="home-contact-name">Your name</label>
-                    <input id="home-contact-name" name="name" autoComplete="name" required value={contactForm.name} onChange={event => updateContactField('name', event.target.value)} />
-                    <label htmlFor="home-contact-email">Email</label>
-                    <input id="home-contact-email" name="email" type="email" autoComplete="email" required value={contactForm.email} onChange={event => updateContactField('email', event.target.value)} />
-                    <label htmlFor="home-contact-website">Your current website <span>(if you have one)</span></label>
-                    <input id="home-contact-website" name="website" type="text" inputMode="url" autoComplete="url" placeholder="www.yourbusiness.co.uk" value={contactForm.website} onChange={event => updateContactField('website', event.target.value)} />
-                    {contactStatus === 'error' && <p className="home-contact-error" role="alert">We couldn’t send your request. Please email hello@salaro.com or call 07485 222490.</p>}
-                    <button type="submit" disabled={contactStatus === 'sending'}>{contactStatus === 'sending' ? 'Sending…' : 'Send — get my free check'}<span aria-hidden="true">→</span></button>
-                  </form>
-                )}
+                <div className="contact-form-heading"><span className="lab">Project enquiry</span></div>
+                <ContactForm idPrefix="home-contact" />
               </div>
             </div>
           </div>
@@ -348,17 +290,17 @@ export default function HomePage() {
             <div className="foot-top">
               <div>
                 <a href="/" className="fbrand">Salaro</a>
-                <p>A UK-led digital consultancy. Practising since 1995.</p>
+                <p>A UK-led digital consultancy with a delivery team in India.</p>
               </div>
-              <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/#move-from-php">PHP migration</a><a href="/advise">Advice</a></div>
-              <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
-              <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
-              <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+              <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+              <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
             </div>
             <div className="foot-bot">
-              <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · 39 Cater Gardens, Guildford, Surrey GU3 3BY</span>
-              <span className="lab">Practising since 1995</span>
-            </div>
+              <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader · Guildford, Surrey, UK</span>
+              <span className="lab">UK-led consultancy</span>
+            <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
           </div>
         </footer>
     </div>
@@ -367,10 +309,10 @@ export default function HomePage() {
 
 const deliveryStages = [
  {name:'Discover',short:'Start with the right questions',title:'Start with the right questions.',description:"We learn how your business works, who your customers are and what's not working today. No brief is too rough to start with.",tags:['Research','Business needs','User insight']},
- {name:'Strategy',short:'Decide what to build',title:'Decide what to build — and what not to.',description:'We turn what we learned into a clear plan, with scope, platform, budget and timeline. You get a fixed quote before any build work starts.',tags:['Scope','Platform choice','Fixed quote']},
+ {name:'Strategy',short:'Decide what to build',title:'Decide what to build — and what not to.',description:'We turn what we learned into a clear plan, with scope, platform, budget and timeline. You review the written proposal before build work starts.',tags:['Scope','Platform choice','Written proposal']},
  {name:'Design',short:'See it before we build it',title:'See it before we build it.',description:'We design the key pages and flows so you can click through and give feedback early. Changes are cheap at this stage, so we make them here.',tags:['Wireframes','Visual design','Prototype']},
  {name:'Develop',short:'Build in the open',title:'Built in the open.',description:'Our team builds on a live preview link you can check at any time. AI tools speed up routine work, and a person reviews every change.',tags:['Live previews','AI-assisted build','Human review']},
- {name:'Launch',short:'Go live, then improve',title:'Go live, then keep improving.',description:'We handle hosting, redirects, SEO checks and the switch-over. After launch we stay on for support and improvements.',tags:['Launch','SEO','Ongoing support']}
+ {name:'Launch',short:'Prepare to go live',title:'Prepare carefully for launch.',description:'We check key pages, redirects and search basics, then coordinate the switch-over. Any additional work is agreed separately.',tags:['Launch','SEO checks','Handover']}
 ];
 function StageGraphic({index}) {return <svg className="journey-svg" viewBox="0 0 120 82" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
  <circle cx="60" cy="41" r="39" opacity=".13" strokeDasharray="2 5"/><path d="M4 41h112M60 2v78" opacity=".12" strokeDasharray="2 4"/><circle cx="60" cy="41" r="32" opacity=".12"/>
@@ -393,7 +335,7 @@ function EngineeringHero(){
       </g>
     </svg>
     <p className="bp-caption serif">From architecture to experience.</p>
-    <div className="bp-footer"><span>1995</span><span className="bp-journey-arrow" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M6 8H232" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" vectorEffect="non-scaling-stroke" opacity=".45"/><path d="M227 4L234 8L227 12" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/><circle cx="4" cy="8" r="1.8" fill="currentColor" opacity=".7"/><path className="bp-arrow-signal" d="M6 8H228" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" vectorEffect="non-scaling-stroke"/></svg></span><span>Today</span></div>
+    <div className="bp-footer"><span>UK</span><span className="bp-journey-arrow" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M6 8H232" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" vectorEffect="non-scaling-stroke" opacity=".45"/><path d="M227 4L234 8L227 12" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/><circle cx="4" cy="8" r="1.8" fill="currentColor" opacity=".7"/><path className="bp-arrow-signal" d="M6 8H228" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" vectorEffect="non-scaling-stroke"/></svg></span><span>India</span></div>
   </div>;
 }
 

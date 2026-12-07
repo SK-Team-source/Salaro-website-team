@@ -1,25 +1,8 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
+import ContactForm from '../components/ContactForm';
 
 export default function ContactPage() {
-  const [form, setForm] = useState({ name: '', email: '', company: '', message: '' });
-  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
-
-  async function handleSubmit(e) {
-    e.preventDefault();
-    setStatus('sending');
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      });
-      setStatus(res.ok ? 'sent' : 'error');
-    } catch {
-      setStatus('error');
-    }
-  }
-
   useEffect(() => {
       // field focus label
         document.querySelectorAll('.field input,.field textarea').forEach(el=>{
@@ -58,10 +41,10 @@ export default function ContactPage() {
           <div className="wrap">
             <a href="/" className="brand">Sala<span>ro</span></a>
             <nav className="nav">
-              <a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact" className="active">Contact</a>
+              <a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact" className="active">Contact</a>
             </nav>
             <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
-            <div className="status"><span className="dot"></span><span className="tag">Replies within one morning</span></div>
+            <div className="status"><span className="dot"></span><span className="tag">Replies within one working day</span></div>
           </div>
         </div>
 
@@ -81,7 +64,7 @@ export default function ContactPage() {
                 <div className="contact-actions"><a className="btn primary" href="#contact-form">Send a note →</a><a className="btn ghost" href="tel:+447485222490">07485 222490</a></div>
                 </div>
                 <div className="contact-hero-details">
-                  <div><span className="tag">01 / Connect</span><a href="mailto:team@salaro.com">team@salaro.com</a></div>
+                  <div><span className="tag">01 / Connect</span><a href="mailto:hello@salaro.com">hello@salaro.com</a></div>
                   <div><span className="tag">02 / Discuss</span><span>30-minute video call</span></div>
                   <div><span className="tag">03 / Collaborate</span><span>UK-based · Remote</span></div>
                 </div>
@@ -104,7 +87,7 @@ export default function ContactPage() {
                 <div className="resp-axis"><span>Now</span><span>Within a day</span><span>Clear next step</span></div>
                 </div>
                 <div className="viz-stats">
-                  <div><b className="serif">1995</b><span className="tag">building for the web since</span></div>
+                  <div><b className="serif">UK + India</b><span className="tag">one delivery team</span></div>
                 </div>
               </div>
             </div>
@@ -114,8 +97,8 @@ export default function ContactPage() {
 
         <section className="stats">
           <div className="wrap"><div className="grid">
-            <div className="stat"><div className="num">30<em>+</em></div><div className="lbl tag">Years of practice</div></div>
-            <div className="stat"><div className="num">Direct</div><div className="lbl tag">Delivery</div></div>
+            <div className="stat"><div className="num">UK-led</div><div className="lbl tag">Business</div></div>
+            <div className="stat"><div className="num">India</div><div className="lbl tag">Delivery team</div></div>
             <div className="stat"><div className="num">Direct</div><div className="lbl tag">Collaboration</div></div>
             <div className="stat"><div className="num">Clear</div><div className="lbl tag">Process</div></div>
           </div></div>
@@ -131,26 +114,9 @@ export default function ContactPage() {
               <div className="sec-head">
                 <div className="tag">Start a project</div>
                 <div className="serif">Send a <span className="it">note</span>.</div>
-                <p className="lead">Tell us what you're trying to build, where you are today, and what success would look like.</p>
+                <p className="lead">Tell us what you’re planning and what you need help with. Enquiries go to hello@salaro.com and we reply within one working day.</p>
               </div>
-              {status === 'sent' ? (
-                <div className="form-success">
-                  <p className="serif" style={{fontSize:'1.4rem',marginBottom:'8px'}}>Message sent.</p>
-                  <p style={{color:'var(--ink-soft)'}}>Thank you — we'll be in touch within a day or two.</p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit}>
-                  <div className="field"><label className="tag" htmlFor="contact-name">Name</label><input required type="text" placeholder="Your name" id="contact-name" value={form.name} onChange={e=>setForm(f=>({...f,name:e.target.value}))} /></div>
-                  <div className="field"><label className="tag" htmlFor="contact-email">Email</label><input required type="email" placeholder="you@example.com" id="contact-email" value={form.email} onChange={e=>setForm(f=>({...f,email:e.target.value}))} /></div>
-                  <div className="field"><label className="tag" htmlFor="contact-company">Company</label><input type="text" placeholder="Optional" id="contact-company" value={form.company} onChange={e=>setForm(f=>({...f,company:e.target.value}))} /></div>
-                  <div className="field"><label className="tag" htmlFor="contact-message">What are you trying to build?</label><textarea required rows="3" placeholder="A short note is enough" id="contact-message" value={form.message} onChange={e=>setForm(f=>({...f,message:e.target.value}))}></textarea></div>
-                  {status === 'error' && <p style={{color:'var(--accent)',marginBottom:'12px'}}>Something went wrong — please email us directly at team@salaro.com</p>}
-                  <div className="submit-row">
-                    <button className="send" type="submit" disabled={status==='sending'}>{status==='sending' ? 'Sending…' : 'Send'} {status!=='sending' && <span className="arw">→</span>}</button>
-                    <span className="or">or write directly to <a href="mailto:team@salaro.com">team@salaro.com</a></span>
-                  </div>
-                </form>
-              )}
+              <ContactForm idPrefix="contact-page" />
             </div>
 
             <div className="vrule"></div>
@@ -162,30 +128,18 @@ export default function ContactPage() {
                 <div className="spine" id="spine"></div>
                 <div className="step"><div className="n">01</div><h4>You write.</h4><p>A short note via this form or by email. No NDA is needed upfront.</p></div>
                 <div className="step"><div className="n">02</div><h4>We talk.</h4><p>A 30-minute video call inside the next few days, so we both know if it's a fit.</p></div>
-                <div className="step"><div className="n">03</div><h4>We propose.</h4><p>A fixed-price proposal usually comes back inside 48 hours of the call.</p></div>
+                <div className="step"><div className="n">03</div><h4>We propose.</h4><p>We send a written proposal with the agreed scope and timing.</p></div>
                 <div className="step"><div className="n">04</div><h4>We build.</h4><p>Two to six weeks of work, depending on scope, with progress visible in your own repo.</p></div>
               </div>
 
               <div className="direct">
-                <div className="row"><div className="k tag">Email</div><div className="v"><a href="mailto:team@salaro.com">team@salaro.com</a></div></div>
+                <div className="row"><div className="k tag">Email</div><div className="v"><a href="mailto:hello@salaro.com">hello@salaro.com</a></div></div>
                 <div className="row"><div className="k tag">Phone</div><div className="v"><a href="tel:+447485222490">07485 222490</a></div></div>
-                <div className="row"><div className="k tag">Location</div><div className="v">UK-based · Remote collaboration</div></div>
+                <div className="row"><div className="k tag">Location</div><div className="v">Guildford, Surrey, UK</div></div>
               </div>
             </div>
 
           </div></div>
-        </section>
-
-
-        <section className="quote">
-          <div className="wrap rv">
-            <div className="mark">&ldquo;</div>
-            <blockquote className="serif">Salaro helped us clarify the brief, sharpen the experience, and ship something that feels like a <em>real product</em> — not a patchwork of requests.</blockquote>
-            <div className="cite">
-              <div className="avatar">RM</div>
-              <div><div className="who">Rachel Morrow</div><div className="role tag">Managing Director · HBM Partners</div></div>
-            </div>
-          </div>
         </section>
 
 
@@ -228,17 +182,17 @@ export default function ContactPage() {
             <div className="foot-top">
               <div>
                 <div className="brand">Sala<span style={{color: 'var(--accent)'}}>ro</span></div>
-                <p>A UK-led digital consultancy. Practising since 1995.</p>
+                <p>A UK-led digital consultancy with a delivery team in India.</p>
               </div>
-              <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
-              <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
-              <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
-              <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="tel:+447485222490">+44 7485 222490</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+              <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+              <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="tel:+447485222490">+44 7485 222490</a></div>
             </div>
             <div className="foot-bot">
-              <span className="tag">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>
-              <span className="tag">Practising since 1995</span>
-            </div>
+              <span className="tag">© 2026 Salaro · a trading name of Salar Golestanian, sole trader</span>
+              <span className="tag">UK-led consultancy</span>
+            <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
           </div>
         </footer>
     </div>

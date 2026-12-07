@@ -12,7 +12,7 @@ export default function TermsPage() {
       <div className="topbar">
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <nav className="nav"><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
           <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
@@ -85,34 +85,33 @@ export default function TermsPage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Sala<span>ro</span></div>
-              <p>A UK-led digital consultancy. Practising since 1995.</p>
+              <p>A UK-led digital consultancy with a delivery team in India.</p>
             </div>
             <div className="fcol">
               <h5>Services</h5>
-              <a href="/build">Websites</a>
+              <a href="/practice">Services</a>
               <a href="/migrate">Migration</a>
-              <a href="/advise">Advice</a>
+              <a href="/advise">Digital advice</a>
             </div>
             <div className="fcol">
               <h5>Our Work</h5>
-              <a href="/work">Recent projects</a>
+              <a href="/work">Case studies</a>
               <a href="/archive">Project archive</a>
             </div>
             <div className="fcol">
               <h5>About</h5>
-              <a href="/studio">Our team</a>
-              <a href="/writing">Writing</a>
+              <a href="/studio">About Salaro</a>
             </div>
             <div className="fcol">
               <h5>Contact</h5>
-              <a href="mailto:team@salaro.com">team@salaro.com</a>
-              <a href="/contact">Get in touch</a>
-              <a href="/privacy">Privacy</a>
+              <a href="mailto:hello@salaro.com">hello@salaro.com</a>
+              <a href="/contact">Contact Salaro</a>
             </div>
           </div>
           <div className="foot-bot">
-            <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>
-            <span className="lab">Practising since 1995</span>
+            <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader</span>
+            <span className="lab">UK-led consultancy</span>
+            <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span>
           </div>
         </div>
       </footer>
