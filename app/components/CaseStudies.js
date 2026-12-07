@@ -26,7 +26,7 @@ export const caseStudies = [
     image: '/images/portfolio/clever-botanics.webp',
     alt: 'Cleverbotanics online store',
     platform: 'Shopify',
-    description: 'A UK shop for CBD oils, hemp flowers and wellbeing products, with 2,400+ five-star Trustpilot reviews.',
+    description: 'A UK online shop for CBD and wellbeing products.',
   },
   {
     name: 'Quantime',
@@ -51,7 +51,7 @@ export const caseStudies = [
 export default function CaseStudies() {
   return (
     <>
-      <p className="case-study-intro">Our portfolio spans our own ventures and client work, built with the same care and practical delivery.</p>
+      <p className="case-study-intro">A selection of digital projects, described in clear terms.</p>
       <div className="case-study-grid">
         {caseStudies.map((study) => (
         <a
@@ -80,20 +80,20 @@ export default function CaseStudies() {
             <div className="case-study-footer">
               <span className="case-study-platform"><span className="lab">Platform</span>{study.platform}</span>
               {study.status && <span className="case-study-status">{study.status}</span>}
-              <span className="case-study-link">Visit site <span aria-hidden="true">↗</span></span>
+              <span className="case-study-link">Visit {study.name} website <span aria-hidden="true">↗</span></span>
             </div>
           </div>
         </a>
         ))}
         <a href="/contact" className="case-study-next case-study-next-banner">
           <div className="next-banner-copy">
-            <span className="lab">Your project</span>
-            <h3 className="serif">Your project next.</h3>
+            <span className="lab">Have a project in mind?</span>
+            <h3 className="serif">Let’s plan your next step.</h3>
           </div>
           <div className="next-banner-services" aria-hidden="true">
             <span>01 / Build</span><span>02 / Migrate</span><span>03 / Advise</span>
           </div>
-          <span className="case-study-link">Start a project <span aria-hidden="true">→</span></span>
+          <span className="case-study-link">Tell us about your project <span aria-hidden="true">→</span></span>
         </a>
       </div>
     </>

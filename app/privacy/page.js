@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <div className="topbar">
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="/practice">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <nav className="nav"><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
           <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
         <div className="wrap">
           <div className="privacy-heading"><span aria-hidden="true">01</span><h2>Our commitment</h2></div>
           <div className="privacy-body">
-          <p>We treat privacy as a foundational part of every engagement. Data is only collected where it is essential, handled securely, and retained only as long as it supports the delivery of our services.</p>
+          <p>We use the details you send us to respond to enquiries and manage client relationships. We handle personal data carefully and retain it only as long as needed for those purposes or to meet legal obligations.</p>
           </div>
         </div>
       </section>
@@ -62,11 +62,10 @@ export default function PrivacyPage() {
         <div className="wrap">
           <div className="privacy-heading"><span aria-hidden="true">02</span><h2>Information we collect</h2></div>
           <div className="privacy-body">
-          <p>We collect the data you provide directly, such as contact details and project requirements, along with technical information for site performance and security.</p>
+          <p>We collect the information you provide in a contact form or email, such as your name, email address, optional phone number, current website and message. Our hosting provider may process basic technical information to deliver and secure the site.</p>
           <ul>
             <li>Contact form submissions and email correspondence</li>
-            <li>Usage data for website analytics</li>
-            <li>Cookies required for basic site operation</li>
+            <li>We do not use analytics, advertising or tracking cookies; see our <a href="/cookies">Cookie Policy</a>.</li>
           </ul>
           </div>
         </div>
@@ -76,7 +75,7 @@ export default function PrivacyPage() {
         <div className="wrap">
           <div className="privacy-heading"><span aria-hidden="true">03</span><h2>How we use your data</h2></div>
           <div className="privacy-body">
-          <p>Data is used only to respond to inquiries, manage client relationships and improve the experience of our website. We do not sell or share your personal data to third parties for marketing purposes.</p>
+          <p>Contact form submissions are emailed to hello@salaro.com using our email delivery provider, Resend. We use the information to respond to your enquiry and do not sell it or use it for third-party marketing.</p>
           </div>
         </div>
       </section>
@@ -86,34 +85,33 @@ export default function PrivacyPage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Sala<span>ro</span></div>
-              <p>A UK-led digital consultancy. Practising since 1995.</p>
+              <p>A UK-led digital consultancy with a delivery team in India.</p>
             </div>
             <div className="fcol">
               <h5>Services</h5>
-              <a href="/build">Websites</a>
+              <a href="/practice">Services</a>
               <a href="/migrate">Migration</a>
-              <a href="/advise">Advice</a>
+              <a href="/advise">Digital advice</a>
             </div>
             <div className="fcol">
               <h5>Our Work</h5>
-              <a href="/work">Recent projects</a>
-              <a href="/archive">Project archive</a>
+              <a href="/work">Case studies</a>
+              <a href="/work">Project archive</a>
             </div>
             <div className="fcol">
               <h5>About</h5>
-              <a href="/studio">Our team</a>
-              <a href="/writing">Writing</a>
+              <a href="/studio">About Salaro</a>
             </div>
             <div className="fcol">
               <h5>Contact</h5>
-              <a href="mailto:team@salaro.com">team@salaro.com</a>
-              <a href="/contact">Get in touch</a>
-              <a href="/terms">Terms</a>
+              <a href="mailto:hello@salaro.com">hello@salaro.com</a>
+              <a href="/contact">Contact Salaro</a>
             </div>
           </div>
           <div className="foot-bot">
-            <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>
-            <span className="lab">Practising since 1995</span>
+            <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader</span>
+            <span className="lab">UK-led consultancy</span>
+            <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span>
           </div>
         </div>
       </footer>

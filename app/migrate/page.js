@@ -25,7 +25,8 @@ export default function MigratePage() {
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
           <nav className="nav">
-            <a href="/practice" className="active">Services</a>
+            <a href="/practice">Services</a>
+            <a href="/migrate" className="active">Migration</a>
             <a href="/work">Our Work</a>
             <a href="/studio">About</a>
             <a href="/contact">Contact</a>
@@ -197,17 +198,17 @@ export default function MigratePage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Salaro</div>
-              <p>A UK web consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
+              <p>A UK-led digital consultancy with a delivery team in India. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
-            <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
-            <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
-            <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>
           <div className="foot-bot">
-            <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>
-            <span className="lab">Practising since 1995</span>
-          </div>
+            <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader</span>
+            <span className="lab">UK-led consultancy</span>
+          <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
         </div>
       </footer>
     </div>

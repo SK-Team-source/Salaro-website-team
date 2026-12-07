@@ -78,7 +78,7 @@ export default function BuildPage() {
       <div className="topbar">
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="/practice" className="active">Services</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <nav className="nav"><a href="/practice" className="active">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
           <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="tel:+447485222490" className="top-cta">Start a project</a>
         </div>
@@ -96,12 +96,12 @@ export default function BuildPage() {
               {[[22,38,'ARCHITECTURE'],[202,38,'RESEARCH'],[22,202,'CODE'],[202,202,'REVIEW']].map(([x,y,label],i)=><g key={label} transform={`translate(${x} ${y})`}><rect width="136" height="60" rx="5" fill={i%2?'#e5ebe1':'#f6e8db'} stroke="#b6b6a5"/><circle cx="14" cy="15" r="3" fill="#7a2f1c" className="engineering-node" style={{animationDelay:`${i*.7}s`}}/><path d="M14 29H105M14 36H84" stroke="#9b9e8c"/><text x="14" y="51" fontSize="9" fontFamily="monospace" fill="#51483d">{label}</text></g>)}
               <rect x="132" y="116" width="96" height="68" rx="8" fill="#faf7ef" stroke="#7a2f1c" strokeWidth="1.5"/><text x="180" y="151" textAnchor="middle" fontSize="24" fontFamily="monospace" fill="#7a2f1c">{'</>'}</text><text x="180" y="169" textAnchor="middle" fontSize="9" fontFamily="monospace" fill="#526b59">BUILD SYSTEM</text>
             </svg>
-            <div className="build-blueprint-foot lab"><span>Plan → Build → Review</span><span>1995 — Today</span></div>
+            <div className="build-blueprint-foot lab"><span>Plan → Build → Review</span><span>Clear delivery</span></div>
           </div>
           <div className="build-hero-copy rv">
             <div className="eyebrow lab a kicker">Practice · Build</div>
             <h1>Built on <span className="it">code</span>, not templates.</h1>
-            <p className="lead">Millions of sites already exist — a template makes you one more. We design and build platforms from first principles: an architect, a researcher, a developer and a reviewer working in sequence, under human judgment, to ship work a generalist agency can't.</p>
+            <p className="lead">We design and build digital products around your business and customers. Our UK lead works with our delivery team in India, with a person reviewing every stage.</p>
           <div className="aside rv">
             <div className="row"><span className="k">Service</span><span className="v">Build</span></div>
             <div className="row"><span className="k">Covers</span><span className="v">Web · Commerce · Apps · AI</span></div>
@@ -168,7 +168,7 @@ export default function BuildPage() {
         <div className="wrap">
           <div className="head-row rv">
             <h2 className="serif">How we <span className="it">ship</span>.</h2>
-            <p className="desc">Not a black box. Five roles work the build in sequence — each handing to the next, every stage signed off under human review. Practising since 1995, we bring that experience to every step.</p>
+            <p className="desc">You can see how the work is progressing. Our team plans, designs and builds in stages, with decisions reviewed before moving on.</p>
           </div>
           <div className="ladder rv">
             <div className="rung">
@@ -363,7 +363,7 @@ export default function BuildPage() {
           </div>
           <div className="pipe-foot" style={{borderTop:'none', marginTop:'26px', paddingTop:'0'}}>
             <span className="lab">Every stage · human reviewed</span>
-            <span className="lab a">i → v · practising since 1995</span>
+            <span className="lab a">i → v · reviewed at every stage</span>
           </div>
         </div>
       </section>
@@ -401,7 +401,7 @@ export default function BuildPage() {
                 </ul>
                 <div className="p-foot">
                   <span className="p-stat">The right platform for the job — custom code where it counts.</span>
-                  <a href="/build#web" className="arwlink">Discover <span className="arw">→</span></a>
+                  <a href="/build#web" className="arwlink">Website development details <span className="arw">→</span></a>
                 </div>
               </div>
               <div className="disc-pane" id="commerce" role="tabpanel" data-pane="commerce">
@@ -415,7 +415,7 @@ export default function BuildPage() {
                 </ul>
                 <div className="p-foot">
                   <span className="p-stat">Increasing sales is the goal.</span>
-                  <a href="/build#commerce" className="arwlink">Discover <span className="arw">→</span></a>
+                  <a href="/build#commerce" className="arwlink">Online shop development details <span className="arw">→</span></a>
                 </div>
               </div>
               <div className="disc-pane" id="apps" role="tabpanel" data-pane="apps">
@@ -429,7 +429,7 @@ export default function BuildPage() {
                 </ul>
                 <div className="p-foot">
                   <span className="p-stat">Production quality, at scale.</span>
-                  <a href="/build#apps" className="arwlink">Discover <span className="arw">→</span></a>
+                  <a href="/build#apps" className="arwlink">Application development details <span className="arw">→</span></a>
                 </div>
               </div>
               <div className="disc-pane" id="ai" role="tabpanel" data-pane="ai">
@@ -443,14 +443,13 @@ export default function BuildPage() {
                 </ul>
                 <div className="p-foot">
                   <span className="p-stat">Devised, not decorative.</span>
-                  <a href="/build#ai" className="arwlink">Discover <span className="arw">→</span></a>
+                  <a href="/build#ai" className="arwlink">AI development details <span className="arw">→</span></a>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="svc-markers rv" style={{marginTop:'64px'}}>
-            <div className="mk"><div className="k lab a">Founded</div><div className="v">Since 1995</div></div>
             <div className="mk"><div className="k lab a">Located</div><div className="v">Surrey &amp; London</div></div>
             <div className="mk"><div className="k lab a">Approach</div><div className="v">AI-native at scale</div></div>
             <div className="mk"><div className="k lab a">Focus</div><div className="v">Boutique &amp; technical</div></div>
@@ -471,7 +470,7 @@ export default function BuildPage() {
             <p>Speed, accessibility and search aren't extras we quote for later — they're designed in from the first commit and verified before anything goes live.</p>
             <div className="actions">
               <a href="tel:+447485222490" className="btn-line">Start a project <span className="arw">→</span></a>
-              <a href="/work" className="arwlink">See our work <span className="arw">→</span></a>
+              <a href="/work" className="arwlink">View case studies <span className="arw">→</span></a>
             </div>
           </div>
           <div className="rv">
@@ -501,7 +500,7 @@ export default function BuildPage() {
             <div className="risk">
               <div className="k lab a">Model 01</div>
               <h4 className="serif">Fixed-scope build</h4>
-              <p>A defined brief, a fixed price and a clear ship date. Best when the requirements are known and you want certainty from day one.</p>
+              <p>A defined brief, agreed scope and a clear target date. Best when the requirements are known before work starts.</p>
             </div>
             <div className="risk">
               <div className="k lab a">Model 02</div>
@@ -539,17 +538,17 @@ export default function BuildPage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Salaro</div>
-              <p>A UK web consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
+              <p>A UK-led digital consultancy with a delivery team in India. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
-            <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
-            <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
-            <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="mailto:team@salaro.com">team@salaro.com</a><a href="/contact">Get in touch</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>
           <div className="foot-bot">
-            <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader</span>
-            <span className="lab">Practising since 1995</span>
-          </div>
+            <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader</span>
+            <span className="lab">UK-led consultancy</span>
+          <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
         </div>
       </footer>
     </div>

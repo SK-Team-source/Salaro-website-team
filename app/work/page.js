@@ -30,6 +30,7 @@ export default function WorkPage() {
           <a href="/" className="brand">Sala<span>ro</span></a>
           <nav className="nav">
             <a href="/practice">Services</a>
+            <a href="/migrate">Migration</a>
             <a href="/work" className="active">Our Work</a>
             <a href="/studio">About</a>
             <a href="/contact">Contact</a>
@@ -65,7 +66,7 @@ export default function WorkPage() {
                   <a className="editorial-preview" href={project.url} target="_blank" rel="noopener noreferrer"><Image src={project.image} alt={project.alt} width={800} height={450} sizes="(max-width: 920px) 94vw, 58vw" priority={active===0}/></a>
                 </div>
                 </div><div className="cinema-bottom"><div className="cinema-progress" aria-hidden="true"><i key={active}/></div>
-                <div className="cinema-details"><div key={project.name} className="cinema-copy"><h2 className="serif">{project.name}</h2><p>{project.description}</p><span className="lab">{project.platform}{project.status ? ` · ${project.status}` : ''}</span> <a className="cinema-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit site ↗</a></div><div className="cinema-controls"><button type="button" aria-label="Previous project" onClick={()=>setActive(i=>(i+caseStudies.length-1)%caseStudies.length)}>←</button><button type="button" aria-label={playing?'Pause slideshow':'Play slideshow'} onClick={()=>setPlaying(p=>!p)}>{playing?'Ⅱ':'▷'}</button><button type="button" aria-label="Next project" onClick={()=>setActive(i=>(i+1)%caseStudies.length)}>→</button></div></div>
+                <div className="cinema-details"><div key={project.name} className="cinema-copy"><h2 className="serif">{project.name}</h2><p>{project.description}</p><span className="lab">{project.platform}{project.status ? ` · ${project.status}` : ''}</span> <a className="cinema-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit {project.name} website ↗</a></div><div className="cinema-controls"><button type="button" aria-label="Previous project" onClick={()=>setActive(i=>(i+caseStudies.length-1)%caseStudies.length)}>←</button><button type="button" aria-label={playing?'Pause slideshow':'Play slideshow'} onClick={()=>setPlaying(p=>!p)}>{playing?'Ⅱ':'▷'}</button><button type="button" aria-label="Next project" onClick={()=>setActive(i=>(i+1)%caseStudies.length)}>→</button></div></div>
                 <div className="editorial-thumbs">{caseStudies.map((item,i)=><button key={item.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)}><Image src={item.image} alt="" width={160} height={90} sizes="(max-width: 600px) 25vw, 12vw"/><span>{item.name}</span></button>)}</div>
               </div></div>
             </div>
@@ -256,17 +257,17 @@ export default function WorkPage() {
           <div className="foot-top">
             <div>
               <a href="/" className="fbrand">Salaro</a>
-              <p>Strategy, product direction, and long-term platform care. Practising since 1995.</p>
+              <p>Strategy, product direction, and long-term platform care. UK-led consultancy.</p>
             </div>
-            <div className="fcol"><h5>Services</h5><a href="/build">Websites</a><a href="/migrate">Migration</a><a href="/advise">Advice</a></div>
-            <div className="fcol"><h5>Our Work</h5><a href="/work">Recent projects</a><a href="/archive">Project archive</a></div>
-            <div className="fcol"><h5>About</h5><a href="/studio">Our team</a><a href="/writing">Writing</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="tel:+447485222490">+44 7485 222490</a><a href="/contact">Get in touch</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="tel:+447485222490">+44 7485 222490</a><a href="/contact">Contact Salaro</a></div>
           </div>
           <div className="foot-bot">
-            <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · Guildford, Surrey</span>
+            <span className="lab">© 2026 Salaro · a trading name of Salar Golestanian, sole trader · Guildford, Surrey, UK</span>
             <span className="lab">UK-led practice</span>
-          </div>
+          <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
         </div>
       </footer>
     </div>
