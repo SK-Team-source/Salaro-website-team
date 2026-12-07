@@ -81,6 +81,7 @@ export default function PracticePage() {
             <div className="rowhead rv in">
               <div className="num lab a">01 / How a project works</div>
               <h2 className="serif">Clear steps, <span className="rust">from the start.</span></h2>
+              <div className="practice-process-art" aria-hidden="true"><svg viewBox="0 0 420 180" fill="none" stroke="currentColor" strokeWidth="1.3"><path d="M55 90H365" strokeDasharray="4 5"/><path className="practice-moving" d="M55 90H365"/>{[55,158,261,365].map((x,i)=><g key={x} style={{'--step':i}}><rect x={x-34} y="56" width="68" height="68" rx="5" fill="#faf8f2"/><circle className="practice-node-glow" cx={x} cy="90" r="29" stroke="#b5735a"/><text x={x} y="150" textAnchor="middle" stroke="none" fill="currentColor" fontSize="10" fontFamily="monospace">{['STRATEGY','DESIGN','DEVELOP','LAUNCH'][i]}</text></g>)}<path d="M40 103V78H70V103M46 96L54 87L61 92L67 82M140 75H176V105H140ZM140 83H176M151 83V105M252 81L242 90L252 99M270 81L280 90L270 99M265 77L257 103M350 90L361 101L380 79" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"/></svg></div>
             </div>
             <div className="content rv in">
               <p>We start by understanding your business, your customers and what needs to change. You see the plan and the design before development begins. Our team shares progress as it builds, then prepares the site for launch.</p>
@@ -88,6 +89,7 @@ export default function PracticePage() {
                 {projectSteps.map(([title, description], index) => (
                   <li key={title}>
                     <span className="client-node" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    <svg className="practice-stage-icon" viewBox="0 0 100 60" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><rect x="10" y="8" width="80" height="44" rx="3"/><path d="M10 17H90"/>{index===0?<><path d="M22 43L40 31L54 36L78 23"/><circle className="practice-node-glow" cx="78" cy="23" r="5"/></>:index===1?<><path d="M20 24H47V44H20ZM55 24H80M55 31H80M55 38H72"/><path className="practice-moving" d="M20 24H47V44H20Z"/></>:index===2?<><path d="M38 25L27 34L38 43M62 25L73 34L62 43M55 22L45 46"/><path className="practice-moving" d="M20 48H80"/></>:<><circle cx="50" cy="34" r="13"/><path className="practice-moving" d="M42 34L48 40L59 28"/></>}</svg>
                     <strong>{title}</strong>
                     <small>{description}</small>
                   </li>
@@ -104,6 +106,7 @@ export default function PracticePage() {
             <div className="rowhead rv in">
               <div className="num lab a">02 / Who you work with</div>
               <h2 className="serif">UK-led. <span className="rust">Delivered together.</span></h2>
+              <div className="practice-team-art" aria-hidden="true"><svg viewBox="0 0 420 180" fill="none" stroke="currentColor" strokeWidth="1.3"><path d="M82 90C155 12 265 12 338 90M82 90C155 168 265 168 338 90" strokeDasharray="4 6"/><path className="practice-moving" d="M82 90C155 12 265 12 338 90"/><path className="practice-moving reverse" d="M338 90C265 168 155 168 82 90"/>{[82,338].map((x,i)=><g key={x} style={{'--step':i*2}}><circle cx={x} cy="90" r="39" fill="#faf8f2"/><circle className="practice-node-glow" cx={x} cy="90" r="46"/><circle cx={x} cy="80" r="10"/><path d={`M${x-19} 108Q${x} 87 ${x+19} 108`}/><text x={x} y="151" textAnchor="middle" stroke="none" fill="currentColor" fontSize="12" fontFamily="monospace">{i?'INDIA':'UK'}</text></g>)}<rect x="185" y="70" width="50" height="40" rx="4" fill="#faf8f2"/><path d="M195 82H225M195 90H218M195 98H225"/></svg></div>
             </div>
             <div className="content rv in">
               <div className="loc">

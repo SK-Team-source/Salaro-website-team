@@ -71,10 +71,13 @@ export default function AdvisePage() {
               <div className="sig" key={title}>
                 <div className="signal-top">
                   <div className="n serif">0{index + 1}</div>
-                  <svg className="signal-art" viewBox="0 0 100 60" aria-hidden="true">
-                    {index === 0 && <><path d="M12 44H86M20 44V28H34V44M42 44V18H56V44M64 44V8H78V44" /><path className="signal-motion" d="M18 24L48 12L76 4" /></>}
-                    {index === 1 && <><path d="M12 28H35L45 12L57 44L67 28H88" /><circle className="signal-pulse" cx="45" cy="12" r="5" /></>}
-                    {index === 2 && <><rect x="15" y="8" width="46" height="40" rx="3" /><path d="M24 19H50M24 27H44M24 35H39" /><circle cx="65" cy="34" r="13" /><path className="signal-motion" d="M74 44L87 55" /></>}
+                  <span className="lab advice-stage">{['Define direction', 'Assess the system', 'Clarify next steps'][index]}</span>
+                </div>
+                <div className="advice-diagram">
+                  <svg className="signal-art" viewBox="0 0 240 120" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    {index === 0 && <><rect x="25" y="18" width="190" height="84" rx="4"/><path d="M25 39H215M40 29H65M45 58H90M45 72H78M45 86H85"/><rect x="110" y="76" width="20" height="14" className="diagram-wash advice-bar" style={{animationDelay:"0s"}}/><rect x="141" y="61" width="20" height="29" className="diagram-wash advice-bar" style={{animationDelay:".25s"}}/><rect x="172" y="46" width="20" height="44" className="diagram-wash advice-bar" style={{animationDelay:".5s"}}/><path className="signal-motion" d="M112 66L151 48L190 30"/>{[[112,66],[151,48],[190,30]].map(([x,y],i)=><circle key={x} className="inner-milestone" cx={x} cy={y} r="4" style={{animationDelay:`${i*.7}s`}}/>)}<circle className="advice-travel" cx="112" cy="66" r="3" fill="currentColor"/></>}
+                    {index === 1 && <><rect x="30" y="20" width="155" height="80" rx="4"/><path d="M30 38H185M42 29H62"/><path className="inner-wave" d="M45 68H67L79 51L94 83L108 62H129"/><g className="inner-lens"><circle cx="160" cy="69" r="27" className="diagram-wash"/><circle cx="160" cy="69" r="19"/><path d="M180 88L205 109" strokeWidth="3"/><circle className="signal-pulse" cx="160" cy="69" r="5"/><path className="advice-scan" d="M145 69H175"/><circle className="advice-ring" cx="160" cy="69" r="19"/></g></>}
+                    {index === 2 && <><rect x="48" y="12" width="144" height="96" rx="4"/><path d="M65 29H145M65 38H125"/>{[52,72,92].map((y,i)=><g key={y}><rect x="65" y={y-8} width="13" height="13" rx="2" className="diagram-wash"/><path className="advice-check" style={{animationDelay:`${i*.55}s`}} d={`M68 ${y-2}l3 3 5 -6`}/><path d={`M88 ${y-2}H172`} opacity=".25"/><path className="inner-progress" style={{animationDelay:`${i*.55}s`}} d={`M88 ${y-2}H172`}/></g>)}<circle className="inner-complete" cx="207" cy="91" r="12"/><path className="inner-complete" d="M201 91l4 4 8 -9"/></>}
                   </svg>
                 </div>
                 <h4 className="serif">{title}</h4>
