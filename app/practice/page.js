@@ -9,7 +9,7 @@ const projectSteps = [
 
 export default function PracticePage() {
   return (
-    <div className="p-practice">
+    <div className="p-practice practice-signature">
       <SiteHeader active="services" />
       <header className="hero drifting-field">
         <div className="wrap">
@@ -33,7 +33,8 @@ export default function PracticePage() {
               <div className="practice-globe-art" role="img" aria-label="A connected digital delivery team">
                 <svg viewBox="0 0 680 380" aria-hidden="true">
                   <defs>
-                    <radialGradient id="practiceSphere" cx="35%" cy="28%" r="75%"><stop stopColor="#fffdf8" /><stop offset="1" stopColor="#e7d8c3" /></radialGradient>
+                    <pattern id="practiceDots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#526b59" opacity=".65" /></pattern>
+                     <radialGradient id="practiceSphere" cx="35%" cy="28%" r="75%"><stop stopColor="#fffdf8" /><stop offset="1" stopColor="#e7d8c3" /></radialGradient>
                     <linearGradient id="practiceOrbit"><stop stopColor="#b5c7b7" /><stop offset="1" stopColor="#b46a42" /></linearGradient>
                   </defs>
                   <ellipse cx="340" cy="190" rx="290" ry="95" transform="rotate(-17 340 190)" fill="none" stroke="url(#practiceOrbit)" strokeDasharray="3 7" />
@@ -44,8 +45,12 @@ export default function PracticePage() {
                     <ellipse cx="340" cy="190" rx="142" ry="48" />
                     <ellipse cx="340" cy="190" rx="142" ry="98" />
                   </g>
-                  <path d="M225 154C270 74 402 82 456 211" fill="none" stroke="#7a2f1c" strokeWidth="2" />
-                  <circle cx="225" cy="154" r="8" fill="#7a2f1c" />
+                  <g fill="url(#practiceDots)" opacity=".8"><path d="M257 91l38 -20 36 13 12 24 39 7 28 27 -16 24 -37 -3 -17 26 -31 -12 -15 -34 -31 -12Z"/><path d="M305 181l36 4 31 25 -10 42 -26 48 -20 -19 -10 -39 -23 -30Z"/><path d="M390 117l45 5 28 29 13 42 -20 30 -24 -13 -12 -35 -30 -17Z"/></g>
+                   <path className="signature-orbit" d="M225 154C270 74 402 82 456 211" fill="none" stroke="#b5735a" strokeWidth="5" opacity=".22" />
+                   <path d="M225 154C270 74 402 82 456 211" fill="none" stroke="#7a2f1c" strokeWidth="2" />
+                  <circle className="signature-beacon" cx="225" cy="154" r="15" fill="none" stroke="#7a2f1c" />
+                   <circle className="signature-beacon" cx="456" cy="211" r="15" fill="none" stroke="#526b59" />
+                   <circle cx="225" cy="154" r="8" fill="#7a2f1c" />
                   <circle cx="456" cy="211" r="8" fill="#526b59" />
                   <text x="225" y="136" textAnchor="middle" fill="#5c5348" fontFamily="monospace" fontSize="13">UK</text>
                   <text x="456" y="237" textAnchor="middle" fill="#5c5348" fontFamily="monospace" fontSize="13">INDIA</text>
@@ -80,9 +85,9 @@ export default function PracticePage() {
             <div className="content rv in">
               <p>We start by understanding your business, your customers and what needs to change. You see the plan and the design before development begins. Our team shares progress as it builds, then prepares the site for launch.</p>
               <ul className="client-flow">
-                {projectSteps.map(([title, description]) => (
+                {projectSteps.map(([title, description], index) => (
                   <li key={title}>
-                    <span className="client-node" aria-hidden="true" />
+                    <span className="client-node" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                     <strong>{title}</strong>
                     <small>{description}</small>
                   </li>
