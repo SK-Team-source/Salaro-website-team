@@ -541,7 +541,7 @@ export default function BuildPage() {
               <p>A UK-led digital consultancy with a delivery team in India. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
             <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
-            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/archive">Project archive</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
             <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
             <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>

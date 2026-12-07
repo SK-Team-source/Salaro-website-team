@@ -34,7 +34,7 @@ export function SiteFooter() {
             <p>Guildford, Surrey, UK</p>
           </div>
           <div className="fcol"><h5>Services</h5><a href="/practice">Websites and digital products</a><a href="/migrate">Website migration</a><a href="/advise">Digital advice</a></div>
-          <div className="fcol"><h5>Our work</h5><a href="/work">Case studies</a><a href="/archive">Project archive</a></div>
+          <div className="fcol"><h5>Our work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
           <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a></div>
           <div className="fcol"><h5>Legal</h5><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></div>
         </div>

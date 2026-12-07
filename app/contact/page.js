@@ -185,7 +185,7 @@ export default function ContactPage() {
                 <p>A UK-led digital consultancy with a delivery team in India.</p>
               </div>
               <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/advise">Digital advice</a></div>
-              <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/archive">Project archive</a></div>
+              <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
               <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
               <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="tel:+447485222490">+44 7485 222490</a></div>
             </div>

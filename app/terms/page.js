@@ -96,7 +96,7 @@ export default function TermsPage() {
             <div className="fcol">
               <h5>Our Work</h5>
               <a href="/work">Case studies</a>
-              <a href="/archive">Project archive</a>
+              <a href="/work">Project archive</a>
             </div>
             <div className="fcol">
               <h5>About</h5>
