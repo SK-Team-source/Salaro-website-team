@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function CookiePolicyPage() {
   return (
-    <div className="plain-page">
+    <div className="plain-page p-legal">
       <SiteHeader />
       <main className="plain-page-content wrap">
         <header className="plain-page-hero">

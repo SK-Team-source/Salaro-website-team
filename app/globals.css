@@ -6171,6 +6171,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
 .plain-page-content{max-width:1000px;padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(60px,9vw,130px)}
 .plain-page-hero{max-width:760px;padding-bottom:48px;border-bottom:1px solid var(--line)}
 .plain-page-hero .lab{margin-bottom:18px}
+.plain-page-hero h1,.plain-page-section h2{font-family:"Fraunces",Georgia,serif;font-weight:300}
 .plain-page-hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.04em}
 .plain-page-intro{max-width:690px;margin-top:24px;color:var(--ink-soft);font-size:clamp(18px,2vw,22px);line-height:1.65}
 .plain-page-section{max-width:740px;padding:38px 0;border-bottom:1px solid var(--line)}
