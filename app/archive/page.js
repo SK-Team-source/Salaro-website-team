@@ -4,6 +4,7 @@ export default function ArchivePage() {
   return (
     <PlainPage
       active="work"
+      pageClass="pg-archive"
       eyebrow="Our work"
       title="Project archive."
       intro="We are preparing older project details for publication. For current examples and case studies, visit our work page."

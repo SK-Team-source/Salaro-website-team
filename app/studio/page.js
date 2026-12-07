@@ -4,6 +4,7 @@ export default function StudioPage() {
   return (
     <PlainPage
       active="about"
+      pageClass="p-studio"
       eyebrow="About Salaro"
       title="A UK-led consultancy, working as one team."
       intro="Salar Golestanian leads the business from Guildford, Surrey. Our delivery team in India works with him to plan and deliver websites and digital products."

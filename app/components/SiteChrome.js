@@ -1,4 +1,9 @@
+'use client';
+
+import { useState } from 'react';
+
 export function SiteHeader({ active }) {
+  const [menuOpen, setMenuOpen] = useState(false);
   const links = [
     { href: '/practice', label: 'Services', key: 'services' },
     { href: '/migrate', label: 'Migration', key: 'migration' },
@@ -11,12 +16,12 @@ export function SiteHeader({ active }) {
     <div className="topbar">
       <div className="wrap">
         <a href="/" className="brand" aria-label="Salaro home">Salaro</a>
-        <nav className="nav" aria-label="Main navigation">
+        <nav className={`nav${menuOpen ? ' open' : ''}`} aria-label="Main navigation">
           {links.map((link) => (
             <a href={link.href} className={active === link.key ? 'active' : undefined} key={link.key}>{link.label}</a>
           ))}
         </nav>
-        <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
+        <button type="button" className={`menu-toggle${menuOpen ? ' open' : ''}`} aria-expanded={menuOpen} aria-label="Toggle navigation menu" onClick={() => setMenuOpen(!menuOpen)}><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
         <a href="/contact" className="top-cta">Start a conversation</a>
       </div>
     </div>

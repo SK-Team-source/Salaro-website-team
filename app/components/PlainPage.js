@@ -1,8 +1,8 @@
 import { SiteFooter, SiteHeader } from './SiteChrome';
 
-export default function PlainPage({ active, eyebrow, title, intro, sections = [], ctaHref = '/contact', ctaLabel = 'Talk to Salaro about your project' }) {
+export default function PlainPage({ active, pageClass, eyebrow, title, intro, sections = [], ctaHref = '/contact', ctaLabel = 'Talk to Salaro about your project' }) {
   return (
-    <div className="plain-page">
+    <div className={`plain-page ${pageClass}`}>
       <SiteHeader active={active} />
       <main className="plain-page-content wrap">
         <header className="plain-page-hero">

@@ -4,6 +4,7 @@ export default function AdvisePage() {
   return (
     <PlainPage
       active="services"
+      pageClass="pg-advise"
       eyebrow="Digital advice"
       title="Get a clear view before you commit."
       intro="Salar Golestanian leads the work from the UK, with delivery support from our team in India. We help businesses decide what to build, improve or leave as it is."

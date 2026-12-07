@@ -4,6 +4,7 @@ export default function PracticePage() {
   return (
     <PlainPage
       active="services"
+      pageClass="p-practice"
       eyebrow="Services"
       title="Digital work, explained clearly."
       intro="Salar Golestanian leads the business from the UK, working with an experienced delivery team in India. Together, we plan, design, build and launch websites and digital products."
